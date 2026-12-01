@@ -1,50 +1,24 @@
 ---
 import type { SupportedLanguage } from '../i18n/ui';
 import { defaultLang, useTranslatedPath } from '../i18n/utils';
-import { mixModularGuide, wheelModularGuide, extraMixBrownSections, extraWheelHarmonySections } from '../i18n/toolGuides';
+import { mixModularGuide, wheelModularGuide, extraWheelHarmonySections } from '../i18n/toolGuides';
 import ScientificReferences from './ScientificReferences.astro';
 
 interface Props {
   tool: 'mix' | 'wheel';
   lang?: SupportedLanguage;
-  includeBrownGuide?: boolean;
   includeHarmonyGuide?: boolean;
 }
 
 const {
   tool,
   lang = defaultLang,
-  includeBrownGuide = false,
   includeHarmonyGuide = false,
 } = Astro.props;
 const translatePath = useTranslatedPath(lang);
 const copy = tool === 'mix' ? mixModularGuide[lang] || mixModularGuide.en : wheelModularGuide[lang] || wheelModularGuide.en;
-const brownGuide = includeBrownGuide ? extraMixBrownSections[lang] : undefined;
 const harmonyGuide = includeHarmonyGuide ? extraWheelHarmonySections[lang] : undefined;
 ---
-
-{
-  brownGuide && (
-    <section id="mix-brown" class="scroll-mt-20 space-y-4">
-      <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-        {brownGuide.heading}
-      </h3>
-      <p>{brownGuide.intro}</p>
-      <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        {brownGuide.cards.map((card) => (
-          <div class="rounded-xl border border-[#ebebeb] bg-[#fafafa] p-4 dark:border-[#222222] dark:bg-[#141414]">
-            <span class="font-mono text-xs font-bold text-[#171717] dark:text-white">
-              {card.title}
-            </span>
-            <p class="mt-2 text-xs text-[#4d4d4d] dark:text-[#a1a1aa]">
-              {card.text}
-            </p>
-          </div>
-        ))}
-      </div>
-    </section>
-  )
-}
 
 {
   harmonyGuide && (

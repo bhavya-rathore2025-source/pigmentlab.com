@@ -10,11 +10,6 @@ export interface StepItem {
   description: string;
 }
 
-export interface MixBrownCard {
-  title: string;
-  text: string;
-}
-
 export interface ModularGuideCopy {
   howToTitle: string;
   howToIntro: string;
@@ -22,12 +17,6 @@ export interface ModularGuideCopy {
   inlineLinkPrompt: string;
   inlineLinkText: string;
   inlineLinkPath: '/color-wheel' | '/mix';
-}
-
-export interface BrownGuideCopy {
-  heading: string;
-  intro: string;
-  cards: [MixBrownCard, MixBrownCard, MixBrownCard];
 }
 
 export interface HarmonyGuideCopy {
@@ -80,85 +69,6 @@ export const aboutJumpLinks: Record<SupportedLanguage, JumpLinkItem[]> = {
   ],
 };
 
-export const extraMixBrownSections: Partial<Record<SupportedLanguage, BrownGuideCopy>> = {
-  en: {
-    heading: '3. How to Mix Brown Paint: Best Pigment Ratios',
-    intro:
-      'Mixing brown from primary or complementary paints is one of the most frequent studio questions. Because brown is a balanced neutral rather than a primary hue, try these three reliable recipes in the simulator:',
-    cards: [
-      {
-        title: 'Method A: 3 Primaries',
-        text: 'Blend Red + Yellow + Blue in roughly equal parts. Bias toward Yellow for warm ochre brown or toward Red for chestnut.',
-      },
-      {
-        title: 'Method B: Complementaries',
-        text: 'Mix opposite hues such as Red + Green or Blue + Orange. Complementary pigment pairs neutralize cleanly into natural earth browns.',
-      },
-      {
-        title: 'Method C: Tint & Deepen',
-        text: 'Add Titanium White for beige and sand tones, or a touch of Ultramarine Blue instead of black for rich dark chocolate browns.',
-      },
-    ],
-  },
-  es: {
-    heading: '3. Cómo mezclar colores para obtener marrón',
-    intro:
-      'Saber qué colores mezclar para obtener marrón es clave en pintura artística y decoración. Al no ser un color primario, puedes lograrlo con estas tres fórmulas:',
-    cards: [
-      {
-        title: 'Método A: 3 Primarios',
-        text: 'Combina Rojo + Amarillo + Azul en proporciones equilibradas. Añade más Amarillo para tonos ocre o más Rojo para marrón castaño.',
-      },
-      {
-        title: 'Método B: Complementarios',
-        text: 'Mezcla parejas opuestas como Rojo + Verde o Azul + Naranja para lograr un marrón tierra natural sin aspecto grisáceo.',
-      },
-      {
-        title: 'Método C: Aclarar y Oscurecer',
-        text: 'Usa Blanco Titanio para tonos beige y arena, o Azul Ultramar en lugar de negro para marrones chocolate profundos.',
-      },
-    ],
-  },
-  ru: {
-    heading: '3. Как смешать краски, чтобы получить коричневый цвет',
-    intro:
-      'Коричневый не входит в число основных цветов, поэтому художники получают его сбалансированным смешиванием пигментов. Попробуйте три классических рецепта:',
-    cards: [
-      {
-        title: 'Способ 1: 3 основных цвета',
-        text: 'Смешайте Красный + Желтый + Синий в близких пропорциях. Больше желтого даст теплую охру, больше красного — каштановый оттенок.',
-      },
-      {
-        title: 'Способ 2: Комплементарные пары',
-        text: 'Соедините противоположные цвета: Красный + Зеленый или Синий + Оранжевый. Это дает благородный природный коричневый тон.',
-      },
-      {
-        title: 'Способ 3: Оттенки и глубина',
-        text: 'Добавьте Титановые белила для бежевых тонов и немного Ультрамарина вместо черного для глубокого шоколадного цвета.',
-      },
-    ],
-  },
-  ja: {
-    heading: '3. 3原色や補色を使った茶色の調色レシピ',
-    intro:
-      '絵の具で自然な茶色を作るには、複数の色をバランスよく混ぜ合わせる必要があります。シミュレーターで次の3つの配合パターンをお試しください。',
-    cards: [
-      {
-        title: '方法1：3原色のブレンド（赤＋黄＋青）',
-        text: '赤・黄・青をほぼ均等にブレンドします。黄色を多めにすると温かみのある黄土色（オーカー）、赤を多めにすると赤褐色（チェスナット）になります。',
-      },
-      {
-        title: '方法2：補色同士の組み合わせ',
-        text: '赤＋緑、あるいは青＋オレンジなど、向かい合う補色ペアを合わせると、濁らずに自然なアースブラウン（土色）が作れます。',
-      },
-      {
-        title: '方法3：明度・深みの調整',
-        text: 'チタニウムホワイトを加えてベージュやサンドカラーに、黒の代わりにウルトラマリンブルーを少量加えて濃厚なチョコレートブラウンに調整できます。',
-      },
-    ],
-  },
-};
-
 export const extraWheelHarmonySections: Partial<Record<SupportedLanguage, HarmonyGuideCopy>> = {
   es: {
     heading: '3. Armonías complementarias y contraste simultáneo',
@@ -176,7 +86,7 @@ export const extraWheelHarmonySections: Partial<Record<SupportedLanguage, Harmon
 
 export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
   de: {
-    howToTitle: '4. Schritt-für-Schritt: Farben realistisch mischen & CSS exportieren',
+    howToTitle: '3. Schritt-für-Schritt: Farben realistisch mischen & CSS exportieren',
     howToIntro: 'So berechnen Sie in wenigen Sekunden exakte Farbmischungen und barrierefreie Web-Codes:',
     steps: [
       {
@@ -226,7 +136,7 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
     inlineLinkPath: '/color-wheel',
   },
   fr: {
-    howToTitle: '4. Étape par étape : réussir votre mélange de couleur en ligne',
+    howToTitle: '3. Étape par étape : réussir votre mélange de couleur en ligne',
     howToIntro: 'Suivez ces quatre étapes pour simuler des mélanges réalistes et exporter vos codes couleur :',
     steps: [
       {
@@ -251,7 +161,7 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
     inlineLinkPath: '/color-wheel',
   },
   pt: {
-    howToTitle: '4. Passo a passo: como simular mistura de cores e gerar CSS',
+    howToTitle: '3. Passo a passo: como simular mistura de cores e gerar CSS',
     howToIntro: 'Veja como calcular proporções fiéis de tintas e códigos web em segundos:',
     steps: [
       {
@@ -276,7 +186,7 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
     inlineLinkPath: '/color-wheel',
   },
   es: {
-    howToTitle: '4. Paso a paso: cómo mezclar colores online con física real',
+    howToTitle: '3. Paso a paso: cómo mezclar colores online con física real',
     howToIntro: 'Sigue estos cuatro pasos para simular pigmentos físicos y obtener códigos listos para producción:',
     steps: [
       {
@@ -301,7 +211,7 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
     inlineLinkPath: '/color-wheel',
   },
   ru: {
-    howToTitle: '4. Пошаговая инструкция: как смешать цвета онлайн и получить код',
+    howToTitle: '3. Пошаговая инструкция: как смешать цвета онлайн и получить код',
     howToIntro: 'Выполните четыре простых шага для точного физического смешивания красок:',
     steps: [
       {
@@ -504,7 +414,7 @@ export const wheelModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
     inlineLinkPath: '/mix',
   },
   ja: {
-    howToTitle: '5. 配色パレットの作成手順',
+    howToTitle: '3. 配色パレットの作成手順',
     howToIntro: 'ヨハネス・イッテンの幾何学調和を使って、コントラスト検証済みの配色を作成する手順:',
     steps: [
       {
