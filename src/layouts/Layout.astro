@@ -30,7 +30,7 @@ interface Props {
 const {
   title = "PigmentLab — Subtraktive Farbphysik & Farbtheorie",
   description = "Kostenlose Online-Farbwerkzeuge mit echter Pigmentoptik und Johannes Itten Farblehre. Farben mischen, Farbpaletten erstellen und WCAG-Kontrast testen.",
-  keywords = "pigmentlab, pigment lab, farbkreis, farben mischen, farbrad, farbkreis itten, farbtheorie, farbpaletten generator",
+  keywords,
   currentPath = Astro.url.pathname,
   lang,
   canonicalUrl,
@@ -66,11 +66,6 @@ const defaultSchema = {
   url: `${siteUrl}/`,
   description: description,
   inLanguage: resolvedLang,
-  potentialAction: {
-    "@type": "SearchAction",
-    target: `${siteUrl}/mix?color={search_term_string}`,
-    "query-input": "required name=search_term_string",
-  },
 };
 
 const baseSchemas = schema
@@ -146,7 +141,7 @@ const schemaList =
     <title>{title}</title>
     <meta name="title" content={title} />
     <meta name="description" content={description} />
-    <meta name="keywords" content={keywords} />
+    {keywords && <meta name="keywords" content={keywords} />}
     <meta name="author" content="pigmentlaboratory.com" />
     <meta name="theme-color" content="#171717" />
 

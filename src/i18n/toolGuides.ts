@@ -282,17 +282,17 @@ export const extraMixBrownSections: Partial<Record<SupportedLanguage, BrownGuide
     ],
   },
   ja: {
-    heading: '3. 3色混ぜるシミュレーション：茶色の絵の具を作る混色比率',
+    heading: '3. 3原色や補色を使った茶色の調色レシピ',
     intro:
-      '「絵の具で茶色を作るには何色を混ぜればいい？」は絵画制作やDIYで最も多い疑問です。茶色は単一の純色ではなくバランスの取れた中間色です。シミュレーターで以下の3つの配合を試してみましょう。',
+      '絵の具で自然な茶色を作るには、複数の色をバランスよく混ぜ合わせる必要があります。シミュレーターで次の3つの配合パターンをお試しください。',
     cards: [
       {
-        title: '方法1：3原色を混ぜる（赤＋黄＋青）',
+        title: '方法1：3原色のブレンド（赤＋黄＋青）',
         text: '赤・黄・青をほぼ均等にブレンドします。黄色を多めにすると温かみのある黄土色（オーカー）、赤を多めにすると赤褐色（チェスナット）になります。',
       },
       {
-        title: '方法2：補色同士を混ぜる',
-        text: '赤＋緑、あるいは青＋オレンジなど、色相環で向かい合う補色ペアを混ぜると、濁らずに自然なアースブラウン（土色）が作れます。',
+        title: '方法2：補色同士の組み合わせ',
+        text: '赤＋緑、あるいは青＋オレンジなど、向かい合う補色ペアを合わせると、濁らずに自然なアースブラウン（土色）が作れます。',
       },
       {
         title: '方法3：明度・深みの調整',
@@ -312,8 +312,8 @@ export const extraWheelHarmonySections: Partial<Record<SupportedLanguage, Harmon
     body: 'Комплементарные (дополнительные) цвета расположены напротив друг друга под углом 180 градусов. В круге Иттена (RYB) пары Красный–Зеленый и Синий–Оранжевый усиливают взаимную яркость за счет одновременного контраста, помогая выделить ключевые акценты и кнопки интерфейса.',
   },
   ja: {
-    heading: '3. 色相環における配色組み合わせと補色の原理',
-    body: '色相環で向かい合う180度の色同士は「補色（コンプリメンタリー）」と呼ばれます。イッテン色相環（RYB）における赤と緑、青とオレンジはお互いの鮮やかさを最も引き立て合う同時対比効果を持ち、CTAボタンやアクセントカラーの設計に最適です。',
+    heading: '3. 補色と幾何学的ハーモニーの仕組み',
+    body: 'カラーホイール上で向かい合う180度の色同士は「補色（コンプリメンタリー）」と呼ばれます。イッテンRYBにおける赤と緑、青とオレンジはお互いの鮮やかさを最も引き立て合う同時対比効果を持ち、CTAボタンやアクセントカラーの設計に最適です。',
   },
 };
 
@@ -339,7 +339,7 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
         description: 'Kontrollieren Sie die Live-UI-Vorschau samt WCAG 2.1 AA/AAA Wertung und kopieren Sie HEX, RGB, HSL, CMYK, OKLCH oder CSS-Code.',
       },
     ],
-    whoUsesTitle: '5. Wer nutzt den PigmentLab Farben Mischen Simulator?',
+    whoUsesTitle: '5. Typische Einsatzbereiche dieses Werkzeugs',
     whoUsesIntro: 'Entwickelt für Künstler, Handwerker und digitale Produktteams:',
     personas: [
       {
@@ -353,9 +353,9 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
         description: 'Generieren Sie CSS color-mix()-Formeln im OKLCH-Raum und prüfen Sie Textkontraste sofort nach WCAG 2.1.',
       },
       {
-        badge: 'Raum & DIY',
-        title: 'Maler, Bastler & Textilfärbung',
-        description: 'Planen Sie Wandfarben-Rezepte, Erdtöne und Abtönmischungen anhand der übersichtlichen Mischtabelle.',
+        badge: 'Gestaltung & Lehre',
+        title: 'Illustratoren & kreative Studios',
+        description: 'Planen Sie harmonische Erdtöne, Schattierungen und eigene Rezepturen anhand der Mischtabelle.',
       },
       {
         badge: 'Lehre & Studium',
@@ -446,14 +446,14 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
       },
       {
         title: 'Ajuster les proportions (1%–100%)',
-        description: 'Faites glisser chaque curseur pour doser précisément la recette de peinture ou de teinture.',
+        description: 'Faites glisser chaque curseur pour doser précisément chaque pigment en temps réel.',
       },
       {
         title: 'Vérifier le contraste WCAG et copier',
         description: 'Validez la lisibilité WCAG 2.1 AA/AAA et copiez instantanément les formats HEX, RGB, HSL, CMYK, OKLCH ou CSS.',
       },
     ],
-    whoUsesTitle: '5. À qui s’adresse ce simulateur de mélange de couleurs ?',
+    whoUsesTitle: '5. Cas d’usage principaux',
     whoUsesIntro: 'Conçu pour la peinture physique comme pour le design numérique :',
     personas: [
       {
@@ -467,9 +467,9 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
         description: 'Créez des mélanges OKLCH avec CSS color-mix() et contrôlez le contraste WCAG sur fond clair ou sombre.',
       },
       {
-        badge: 'Déco & Textile',
-        title: 'Bricoleurs, teinturerie & décoration',
-        description: 'Anticipez le rendu de mélanges pour peinture murale ou teinture vêtement grâce au modèle soustractif.',
+        badge: 'Art & Design',
+        title: 'Illustrateurs & projets créatifs',
+        description: 'Planifiez vos mélanges de tons neutres et de pigments artistiques avant de préparer votre palette.',
       },
       {
         badge: 'Pédagogie',
@@ -519,9 +519,9 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
         description: 'Teste receitas com cores primárias e aprenda a dar marrom sem desperdiçar tinta na paleta.',
       },
       {
-        badge: 'Tinta & Decoração',
-        title: 'Pintores e projetos de parede',
-        description: 'Planeje tonalidades neutras e combinações usando a tabela de mistura de cores de tintas para parede.',
+        badge: 'Arte & Design',
+        title: 'Ilustradores e estúdios criativos',
+        description: 'Planeje tonalidades neutras e combinações de pigmentos usando a tabela de referência.',
       },
       {
         badge: 'UI & Frontend',
@@ -661,11 +661,11 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
     inlineLinkPath: '/color-wheel',
   },
   ja: {
-    howToTitle: '4. ステップ解説：色混ぜるシミュレーションの使い方とCSS出力',
-    howToIntro: '直感的な4つのステップで物理的な減法混色を計算し、Web用コードを生成できます:',
+    howToTitle: '4. ツールの使い方とCSSコード書き出し手順',
+    howToIntro: '4つのステップで物理的な光吸収を計算し、Web用コードを生成できます:',
     steps: [
       {
-        title: '混色モードを選択',
+        title: 'ブレンドモードを選択',
         description: '絵の具の光吸収を再現する「絵の具（RYB）」、CSS color-mix()用の「モダンWeb（OKLCH）」、RGBやCMYKから選択します。',
       },
       {
@@ -674,20 +674,20 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
       },
       {
         title: 'スライダーで配合比率を調整（1%〜100%）',
-        description: '各スロットのスライダーを動かして比率を変更すると、混色結果のスウォッチと配合比率がリアルタイムに更新されます。',
+        description: '各スロットのスライダーを動かして比率を変更すると、結果のスウォッチと配合レシピがリアルタイムに更新されます。',
       },
       {
         title: 'WCAGコントラスト検証とコードコピー',
         description: 'UIコンポーネントプレビューで視認性を確認し、WCAG 2.1 AA/AAA判定をチェック。HEX、RGB、HSL、CMYK、OKLCH、CSSコードをコピーできます。',
       },
     ],
-    whoUsesTitle: '5. PigmentLab 混色シミュレーターはどのような方に使われているか？',
+    whoUsesTitle: '5. 主な活用シーン',
     whoUsesIntro: 'アナログのアトリエ制作からデジタルのプロダクト開発まで幅広く活用されています:',
     personas: [
       {
         badge: '絵画・アトリエ',
         title: '油絵・アクリル・水彩画家',
-        description: 'パレットの上で高価な絵の具を無駄にする前に、デジタル上で混色結果や茶色の作り方を事前シミュレーションできます。',
+        description: 'パレットの上で高価な絵の具を無駄にする前に、デジタル上で配合結果や茶色の作り方を事前テストできます。',
       },
       {
         badge: 'UI/UX & Web',
@@ -696,25 +696,25 @@ export const mixModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
       },
       {
         badge: 'DIY・クラフト',
-        title: 'ペイント施工・レジン・染織作家',
-        description: '混色表を参考に塗料やレジン着色剤の配合を計画し、濁りのない理想の色合いを調色できます。',
+        title: 'イラスト・クラフト制作',
+        description: '配合表を参考に塗料や着色のバランスを計画し、濁りのない理想の色合いを調色できます。',
       },
       {
         badge: '美術教育',
         title: '美術講師・デザイン科の学生',
-        description: '画面の加法混色（RGB）と絵の具の減法混色（RYB）の違いを直感的に学び、色彩物理の理解を深められます。',
+        description: '画面の光（RGB）と顔料の吸収（RYB）の違いを直感的に学び、色彩物理の理解を深められます。',
       },
     ],
-    benefitsTitle: '6. 本シミュレーターの主な特長',
+    benefitsTitle: '6. 本ツールの主な特長',
     benefits: [
-      'クベルカ・ムンク理論による物理的減法混色（青＋黄＝鮮やかな緑を実現）。',
-      '絵の具（RYB）、OKLCH、画面RGB、印刷CMYKの4つの混色エンジンを搭載。',
+      'クベルカ・ムンク理論による物理的減法（青＋黄＝鮮やかな緑を実現）。',
+      '絵の具（RYB）、OKLCH、画面RGB、印刷CMYKの4つの計算エンジンを搭載。',
       '最大6色ブレンド、精密なパーセンテージ配合レシピとプリセット保存。',
       '白背景・黒背景でのWCAG 2.1 AA/AAAコントラスト比リアルタイム検証。',
       '完全無料・登録不要・ブラウザ完結でプライバシーも安心。',
     ],
-    inlineLinkPrompt: '混色するだけでなく、調和する補色やカラーパレットを見つけたいですか？',
-    inlineLinkText: 'ヨハネス・イッテン12色相環ツールを開く →',
+    inlineLinkPrompt: '調和する補色やカラーパレットもあわせて探したいですか？',
+    inlineLinkText: 'ヨハネス・イッテン12色ホイールを開く →',
     inlineLinkPath: '/color-wheel',
   },
 };
@@ -1063,19 +1063,19 @@ export const wheelModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
     inlineLinkPath: '/mix',
   },
   ja: {
-    howToTitle: '5. ステップ解説：12色相環を使った美しい配色パレットの作り方',
-    howToIntro: 'ヨハネス・イッテンの幾何学色彩調和を活用し、調和の取れた配色を作成する手順:',
+    howToTitle: '5. 配色パレットの作成手順',
+    howToIntro: 'ヨハネス・イッテンの幾何学調和を使って、コントラスト検証済みの配色を作成する手順:',
     steps: [
       {
-        title: '色相環モデルの選択（イッテンRYBまたはRGB）',
-        description: '赤の対面が緑になる伝統的なバウハウス・イッテンRYB色相環と、デジタル画面用のRGBカラーホイールを1クリックで切り替えられます。',
+        title: 'カラーモデルを選択（イッテンRYBまたはRGB）',
+        description: '赤の対面が緑になる伝統的なバウハウスRYBモデルと、デジタル画面用のRGBホイールを1クリックで切り替えられます。',
       },
       {
         title: '配色ルール（ハーモニー）を選択',
         description: '補色（対照色）、類似色、トライアド（3色）、テトラード（4色）、スプリット補色、モノクロマティックから選択します。',
       },
       {
-        title: '色相ノードをドラッグまたはHEX入力',
+        title: 'ノードをドラッグまたはHEX入力',
         description: 'キャンバス上のノードを回転させてベースカラーを決定するか、色相・彩度・明度スライダーやHEXコードで精密に指定します。',
       },
       {
@@ -1083,8 +1083,8 @@ export const wheelModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
         description: 'WCAG 2.1コントラストマトリクスと色覚シミュレーターで可読性を確認し、Tailwind CSS v4、CSS変数、SVGパレットをエクスポートします。',
       },
     ],
-    whoUsesTitle: '6. PigmentLab 色相環ツールはどのような方に使われているか？',
-    whoUsesIntro: '美術理論とアクセシブルなインターフェースデザインの両立を目指すプロフェッショナルのためのツール:',
+    whoUsesTitle: '6. 主な活用シーン',
+    whoUsesIntro: '美術理論とアクセシブルなインターフェースデザインの両立を目指す方のためのツール:',
     personas: [
       {
         badge: 'UI & デザインシステム',
@@ -1107,16 +1107,16 @@ export const wheelModularGuide: Record<SupportedLanguage, ModularGuideCopy> = {
         description: 'ヨハネス・イッテンのバウハウス色彩論とデジタルRGB色空間の違いを画面上で直接比較・検証。',
       },
     ],
-    benefitsTitle: '7. PigmentLab 色相環ツールの特長',
+    benefitsTitle: '7. 本ツールの主な特長',
     benefits: [
-      'イッテンRYB芸術家色相環とデジタルRGBホイールの1クリック切り替え。',
+      'イッテンRYBモデルとデジタルRGBの1クリック切り替え。',
       '6種類の幾何学的配色ハーモニーと自動9段階シェードスケール（50〜900）。',
       '4種の色覚異常シミュレーションとWCAG 2.1リアルタイムコントラストマトリクス。',
       'Tailwind CSS v4、CSS変数（:root）、SVGファイルへのワンクリック書き出し。',
       '会員登録やアカウントログイン不要、完全無料でブラウザ上で高速動作。',
     ],
-    inlineLinkPrompt: '色相環で選んだ配色を、実際の絵の具のように物理的に混ぜ合わせてみたいですか？',
-    inlineLinkText: '本格的な減法混色シミュレーターで試す →',
+    inlineLinkPrompt: '選んだ配色を、実際の絵の具のように物理的にブレンドして試したいですか？',
+    inlineLinkText: '減法混色シミュレーターで試す →',
     inlineLinkPath: '/mix',
   },
 };

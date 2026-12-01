@@ -481,7 +481,7 @@ export function buildHomePageSchemas(params: {
       listName: 'PigmentLab Interaktive Farbwerkzeuge & Farbwissenschaft Suite',
       listDesc:
         'Kostenlose physikalische Werkzeuge für Farbmischung nach Kubelka-Munk und Farbharmonien nach Johannes Itten.',
-      mixName: 'Farben Mischen Simulator (Pigment Mixer)',
+      mixName: 'PigmentLab Farbmischer (Subtraktive Optik)',
       mixDesc:
         'Interaktiver Farbmischer mit echter physikalischer Pigmentoptik, bis zu 6 Farb-Slots und CSS color-mix() Export.',
       wheelName: 'Farbkreis nach Johannes Itten (Bauhaus Farbrad)',
@@ -547,10 +547,10 @@ export function buildHomePageSchemas(params: {
       listName: 'PigmentLab インタラクティブ色彩科学＆色彩理論スイート',
       listDesc:
         'クベルカ・ムンクの減法混色物理とヨハネス・イッテンのバウハウス色彩調和を体験できる無料ツール。',
-      mixName: '色混ぜるシミュレーション（減法混色スタジオ）',
+      mixName: '減法混色スタジオ（PigmentLab Mixer）',
       mixDesc:
         '本物の絵の具の光学特性を再現したインタラクティブ混色ツール。最大6色ブレンドとCSS color-mix()出力に対応。',
-      wheelName: '12色相環・配色ジェネレーター（イッテンRYB）',
+      wheelName: 'イッテンRYB 12色相環＆配色ジェネレーター',
       wheelDesc:
         '補色配色、6つの調和ルール、WCAG 2.1コントラストマトリクスを備えた伝統的12色相環ツール。',
     },
@@ -570,11 +570,6 @@ export function buildHomePageSchemas(params: {
       name: 'PigmentLab',
       url: siteUrl,
       logo: `${siteUrl}/favicon.svg`,
-    },
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: `${siteUrl}/mix?color={search_term_string}`,
-      'query-input': 'required name=search_term_string',
     },
   };
 

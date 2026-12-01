@@ -16,39 +16,39 @@ const colorWheelFaqSchema = {
       'name': 'What is an interactive color wheel and how is it used in design?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'An interactive color wheel is a design tool that arranges the visible spectrum into a geometric circle. It allows designers and artists to select base hues, adjust saturation and brightness, and calculate mathematically balanced color palettes such as complementary, analogous, and triadic schemes.'
+        'text': 'It is a geometric tool that arranges the visible spectrum into a 360-degree circle, allowing designers and artists to select base hues, adjust saturation and brightness, and calculate balanced palettes such as complementary, analogous, and triadic schemes.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'How does this tool compare to other online color wheels like Adobe?',
+      'name': 'How does this tool compare to Adobe Color and similar palette pickers?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Unlike conventional online color wheels such as Adobe Color that rely solely on digital additive RGB angles and often require an account to save palettes, PigmentLab offers a 1-click toggle between classical Johannes Itten artist RYB (Red opposite Green) and digital RGB, real-time WCAG 2.1 AA/AAA contrast scoring, a 9-step tint and shade scale, and zero login requirements.'
+        'text': 'Unlike conventional pickers such as Adobe Color that rely solely on digital additive RGB angles and often require an account to save palettes, PigmentLab offers a 1-click toggle between classical Johannes Itten artist RYB (Red opposite Green) and digital RGB, real-time WCAG 2.1 AA/AAA contrast scoring, a 9-step tint and shade scale, and zero login requirements.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'What is a complementary color wheel and why is it important?',
+      'name': 'What are complementary pairs and why do they work?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'A complementary color wheel maps colors that sit directly opposite each other across the 360-degree circle (such as Red and Green, or Blue and Orange). These pairs create maximum visual contrast through simultaneous contrast, making them ideal for high-impact call-to-action buttons, badges, and focal points.'
+        'text': 'Complementary pairs sit directly opposite each other across the 360-degree circle (such as Red and Green, or Blue and Orange). Placed side by side, they create maximum visual contrast through simultaneous contrast, making them ideal for call-to-action buttons, badges, and focal points.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'What is the difference between an Itten RYB color wheel chart and a digital RGB wheel?',
+      'name': 'What is the difference between Itten RYB and a digital RGB wheel?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'On a traditional Johannes Itten RYB color wheel chart, the primary pigments are Red, Yellow, and Blue, placing Red opposite Green and Blue opposite Orange. On a digital RGB screen wheel, the primaries are Red, Green, and Blue light, placing Red opposite Cyan and Blue opposite Yellow.'
+        'text': 'In the traditional Johannes Itten RYB model, the primary pigments are Red, Yellow, and Blue, placing Red opposite Green and Blue opposite Orange. On a digital RGB screen, the primaries are Red, Green, and Blue light, placing Red opposite Cyan and Blue opposite Yellow.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'Can I check accessibility and color blindness on this color wheel?',
+      'name': 'Can I check accessibility and color blindness in this studio?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Yes. Our interactive color wheel includes a real-time WCAG 2.1 contrast matrix with AA and AAA pass/fail badges, plus a color vision deficiency simulator supporting Protanopia, Deuteranopia, Tritanopia, and Monochromacy.'
+        'text': 'Yes. The studio includes a real-time WCAG 2.1 contrast matrix with AA and AAA pass/fail badges, plus a color vision deficiency simulator supporting Protanopia, Deuteranopia, Tritanopia, and Monochromacy.'
       }
     }
   ]
@@ -58,9 +58,9 @@ const pageSchema = buildWheelPageSchemas({
   lang: 'en',
   url: 'https://pigmentlaboratory.com/en/color-wheel',
   appName: 'PigmentLab Interactive Color Wheel & Palette Generator',
-  appDescription: 'Free interactive color wheel with Johannes Itten RYB artist mode, digital RGB mode, complementary color wheel generator, WCAG 2.1 contrast checking, and 9-step shade scales.',
-  articleHeadline: 'Johannes Itten RYB Artist Color Wheel vs. Digital RGB Wheel Guide',
-  articleDescription: 'Comparing the 12-hue Bauhaus RYB artist color wheel with additive RGB wheels, harmony geometry, 9-step shade scales, and WCAG 2.1 contrast testing.',
+  appDescription: 'Free interactive palette studio with Johannes Itten RYB artist mode, digital RGB mode, complementary harmonies, WCAG 2.1 contrast checking, and 9-step shade scales.',
+  articleHeadline: 'Johannes Itten RYB Artist Model vs. Digital RGB Reference',
+  articleDescription: 'Comparing the 12-hue Bauhaus RYB artist circle with additive RGB, harmony geometry, 9-step shade scales, and WCAG 2.1 contrast testing.',
   currency: 'USD',
   faqSchema: colorWheelFaqSchema,
 });
@@ -69,7 +69,6 @@ const pageSchema = buildWheelPageSchemas({
 <Layout
   title="Interactive Color Wheel & Palette Generator — PigmentLab"
   description="Interactive color wheel tool with Johannes Itten RYB and RGB modes. Generate complementary color palettes, tint scales, and test WCAG contrast."
-  keywords="color wheel, color wheel online, color wheel chart, complementary color wheel, itten color wheel, color scheme generator, color palette builder"
   currentPath="/en/color-wheel"
   lang="en"
   schema={pageSchema}
@@ -93,7 +92,7 @@ const pageSchema = buildWheelPageSchemas({
         </h1>
 
         <p class="mt-3 text-sm leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa] sm:text-base">
-          Standard screen pickers and conventional online color wheels only use digital RGB angles (Red opposite Cyan). PigmentLab provides a 1-click toggle to switch between the traditional <strong class="text-[#171717] dark:text-white">Johannes Itten Bauhaus RYB artist color wheel</strong> (where <span class="text-[#c41e3a] font-semibold">Red</span> is opposite <span class="text-[#14b82a] font-semibold">Green</span>) and the standard digital web color wheel chart.
+          Standard screen pickers only use digital RGB angles (Red opposite Cyan). PigmentLab provides a 1-click toggle between the traditional <strong class="text-[#171717] dark:text-white">Johannes Itten Bauhaus RYB circle</strong> (where <span class="text-[#c41e3a] font-semibold">Red</span> sits opposite <span class="text-[#14b82a] font-semibold">Green</span>) and the standard digital web spectrum.
         </p>
         <JumpNav items={wheelJumpLinks.en} ariaLabel="Section navigation" />
       </div>
@@ -103,38 +102,38 @@ const pageSchema = buildWheelPageSchemas({
   <!-- Interactive Studio Component -->
   <ColorWheelStudio lang="en" />
 
-  <!-- Comprehensive Educational Guide & SEO Section -->
+  <!-- Reference Section -->
   <article class="border-t border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#0a0a0a] py-16 sm:py-24">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-14">
-        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#8f8f8f] dark:text-[#71717a]">Color Theory & Palette Science</span>
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#8f8f8f] dark:text-[#71717a]">Color Theory &amp; Palette Science</span>
         <h2 class="mt-2 text-3xl font-semibold tracking-tight text-[#171717] dark:text-white sm:text-4xl">
-          The Complete Guide to the Color Wheel, Color Harmonies & Palettes
+          Itten RYB vs. Digital RGB Reference
         </h2>
         <p class="mt-3 text-base text-[#4d4d4d] dark:text-[#a1a1aa]">
-          Master color relationships, generate balanced complementary palettes, and understand classical vs digital color spaces.
+          How Bauhaus color relationships work, how complementary pairs are calculated, and when to switch between RYB and RGB.
         </p>
       </div>
 
       <div class="space-y-12 text-sm sm:text-base leading-relaxed text-[#374151] dark:text-[#d1d5db]">
         <section class="space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            1. Understanding the Color Wheel and Interactive Palette Generator
+            1. How the Circular Harmony Model Works
           </h3>
           <p>
-            The <strong>color wheel</strong> is the cornerstone of color theory, graphic design, and artistic composition. Originating from Sir Isaac Newton’s 1666 circular refraction diagram and later expanded by Goethe and Bauhaus master Johannes Itten, the <strong>color wheel</strong> maps the continuous spectrum of visible light into a manageable geometric circle. Whether you are creating brand identity guidelines, designing accessible user interfaces, or mixing physical paint on canvas, the <strong>color wheel</strong> enables you to predict visual contrast and balance with scientific certainty.
+            Originating from Sir Isaac Newton’s 1666 circular refraction diagram and expanded by Goethe and Bauhaus master Johannes Itten, a circular spectrum maps visible hues into a geometric 360-degree system. Whether you are creating brand guidelines, designing accessible user interfaces, or mixing paint on canvas, it helps predict visual contrast and balance reliably.
           </p>
           <p>
-            An interactive <strong>color wheel tool</strong> takes this classical foundation and elevates it for the digital age. Instead of manually guessing hex codes or relying on clunky operating system dialogs, a dedicated <strong>color wheel tool</strong> allows you to select a primary base hue, sweep across 360 degrees of tonal variations, and automatically calculate balanced secondary and accent palette colors.
+            Instead of guessing hex codes by eye or relying on basic OS pickers, this studio lets you choose a base hue, sweep through tonal variations, and generate balanced accent palettes with live contrast verification.
           </p>
         </section>
 
         <section id="itten-vs-rgb" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            2. The 12-Hue Color Wheel Chart: Classical Artist RYB vs. Digital RGB
+            2. 12-Hue Comparison: Classical Artist RYB vs. Digital RGB
           </h3>
           <p>
-            A <strong>color wheel chart</strong> organizes twelve principal hues into primary, secondary, and tertiary categories. However, the geometric placement of opposite hues differs fundamentally between the traditional artist <strong>color wheel chart</strong> and digital computer screens:
+            Twelve principal hues form the primary, secondary, and tertiary positions around the circle, yet opposite hues sit in very different places depending on whether you work in pigment theory or screen light:
           </p>
           <div class="overflow-x-auto rounded-xl border border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#111111] shadow-2xs">
             <table class="w-full text-left text-xs sm:text-sm">
@@ -172,19 +171,19 @@ const pageSchema = buildWheelPageSchemas({
 
         <section id="harmonies" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            3. Complementary Color Wheel Harmonies
+            3. Complementary Harmonies &amp; Simultaneous Contrast
           </h3>
           <p>
-            The <strong>complementary color wheel</strong> harmony is the single most celebrated visual relationship in design history. By pairing colors located exactly 180 degrees apart, each color amplifies the perceived intensity of the other through physiological simultaneous contrast. In UI and graphic design, complementary pairings create instant focal clarity.
+            Complementary harmony is one of the most reliable visual relationships in design. By pairing hues located 180 degrees apart, each color amplifies the perceived intensity of the other through physiological simultaneous contrast, giving UI and graphic designs clear focal hierarchy.
           </p>
         </section>
 
         <section class="space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            4. How Does This Tool Compare to Other Online Color Wheels Like Adobe?
+            4. How This Compares to Conventional Pickers Like Adobe Color
           </h3>
           <p>
-            While conventional tools like Adobe Color focus predominantly on digital additive RGB angles and often require account logins, PigmentLab is built for both artists and digital designers:
+            While conventional tools focus predominantly on digital additive RGB angles and often require account logins, PigmentLab is built for both artists and digital designers:
           </p>
           <ul class="list-disc pl-5 space-y-1.5">
             <li><strong>Classical Johannes Itten RYB Mode:</strong> True artist color harmony (Red opposite Green).</li>

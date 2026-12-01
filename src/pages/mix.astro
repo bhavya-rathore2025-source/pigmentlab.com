@@ -13,34 +13,34 @@ const germanMixFaqSchema = {
   'mainEntity': [
     {
       '@type': 'Question',
-      'name': 'Wie funktioniert dieser Farben mischen Simulator online?',
+      'name': 'Wie funktioniert dieser Online-Farbmischer?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Unser Farben mischen Simulator nutzt echte subtraktive Pigmentoptik (Kubelka-Munk-Theorie). Anders als typische Bildbearbeitungsprogramme, die RGB-Werte einfach mitteln, simuliert PigmentLab die physikalische Absorption von Lichtteilchen. Deshalb ergibt Blau und Gelb in unserem Tool ein leuchtendes Grün wie bei echten Acryl- oder Ölfarben.'
+        'text': 'Unser Farbmischer nutzt echte subtraktive Pigmentoptik (Kubelka-Munk-Theorie). Anders als typische Bildbearbeitungsprogramme, die RGB-Werte einfach mitteln, simuliert PigmentLab die physikalische Absorption von Lichtteilchen. Deshalb ergibt Blau und Gelb in diesem Werkzeug ein leuchtendes Grün wie bei echten Acryl- oder Ölfarben.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'Wie kann man Farben mischen, um Braun zu erhalten (farben mischen braun)?',
+      'name': 'Wie mischt man Braun aus Grundfarben?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Um Braun zu mischen, gibt es drei bewährte Rezepte: 1. Alle drei Grundfarben (Rot, Gelb und Blau) zu gleichen Teilen mischen. 2. Komplementärfarben kombinieren: Rot und Grün oder Blau und Orange mischen. 3. Für ein warmes Erdbraun: Viel Gelb mit etwas Rot und einem winzigen Hauch Blau oder Schwarz anmischen.'
+        'text': 'Um Braun zu erhalten, gibt es drei bewährte Rezepte: 1. Alle drei Grundfarben (Rot, Gelb und Blau) zu gleichen Teilen kombinieren. 2. Komplementärfarben verbinden: Rot und Grün oder Blau und Orange. 3. Für ein warmes Erdbraun: Viel Gelb mit etwas Rot und einem winzigen Hauch Blau oder Schwarz.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'Kann man Blau oder Rot aus anderen Farben mischen? (Primärfarben mischen)',
+      'name': 'Kann man Blau oder Rot aus anderen Farben herstellen?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'In der klassischen Malerei und subtraktiven Farblehre (RYB) sind Blau und Rot unteilbare Grundfarben (Primärfarben) — sie können aus keinen anderen Farbpigmenten gemischt werden. Im modernen Druckverfahren (CMYK) hingegen lässt sich Rot aus Magenta und Gelb sowie Blau aus Cyan und Magenta mischen. In PigmentLab können Sie beide Systeme physikalisch simulieren.'
+        'text': 'In der klassischen Malerei und subtraktiven Farblehre (RYB) sind Blau und Rot unteilbare Grundfarben (Primärfarben) — sie lassen sich nicht aus anderen Pigmenten anmischen. Im modernen Druckverfahren (CMYK) hingegen entsteht Rot aus Magenta und Gelb sowie Blau aus Cyan und Magenta. In PigmentLab können Sie beide Systeme direkt simulieren.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'Was passiert beim Mischen aller Farben?',
+      'name': 'Was passiert beim Mischen aller Grundfarben?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Beim subtraktiven Mischen (Pigmente und Lacke) absorbieren die Farbpartikel immer mehr Wellenlängen des Lichts — die Mischung wird dunkler und mündet in einem tiefen Dunkelbraun bis Schwarz. Bei additiver Bildschirmmischung (RGB) entsteht stattdessen reines Weiß.'
+        'text': 'Beim subtraktiven Verfahren (Pigmente und Lacke) absorbieren die Farbpartikel immer mehr Wellenlängen des Lichts — die Mischung wird dunkler und mündet in einem tiefen Dunkelbraun bis Schwarz. Bei additiver Bildschirmmischung (RGB) entsteht stattdessen reines Weiß.'
       }
     }
   ]
@@ -49,10 +49,10 @@ const germanMixFaqSchema = {
 const germanMixSchema = buildMixPageSchemas({
   lang: 'de',
   url: 'https://pigmentlaboratory.com/mix',
-  appName: 'PigmentLab Farben Mischen Simulator — Mischtabelle & Farbmischung Rechner',
-  appDescription: 'Kostenloser Farben mischen Simulator online mit echter physikalischer Pigmentoptik. Farben mischen Tabelle, Mischtabelle für Acryl- und Ölfarben, Anleitung wie man Braun mischt und CSS color-mix() Rechner.',
-  articleHeadline: 'Der umfassende Leitfaden: Farben mischen, Mischtabelle und Farbrezepte',
-  articleDescription: 'Authentische subtraktive Farbmischung nach Kubelka-Munk verstehen, Braun mischen berechnen und CSS color-mix() Code generieren.',
+  appName: 'PigmentLab Farbmischer — Mischtabelle & Pigment-Simulator',
+  appDescription: 'Kostenloser Online-Farbmischer mit echter physikalischer Pigmentoptik. Mit Mischtabelle für Acryl und Öl, Rezepten für Braun und CSS color-mix() Rechner.',
+  articleHeadline: 'Pigmentphysik, Mischtabelle und Farbrezepte',
+  articleDescription: 'Authentische subtraktive Farbmischung nach Kubelka-Munk verstehen, Braun-Verhältnisse berechnen und CSS color-mix() Code generieren.',
   currency: 'EUR',
   faqSchema: germanMixFaqSchema,
 });
@@ -60,8 +60,7 @@ const germanMixSchema = buildMixPageSchemas({
 
 <Layout
   title="Farben Mischen Online — Farbmischer & Mischtabelle"
-  description="Kostenloser Farben mischen Simulator mit echter Pigmentphysik. Inklusive Farben mischen Tabelle für Acryl und Öl, Braun mischen und CSS color-mix() Rechner."
-  keywords="farben mischen, farben mischen tabelle, farben mischen simulator, farben mischen braun, mischtabelle farben mischen tabelle, farbmischung, farben mischen online, acrylfarben mischen, ölfarben mischen"
+  description="Kostenloser Farben mischen Simulator mit echter Pigmentphysik. Inklusive Mischtabelle für Acryl und Öl, Braun mischen und CSS color-mix() Rechner."
   currentPath="/mix"
   lang="de"
   schema={germanMixSchema}
@@ -81,11 +80,11 @@ const germanMixSchema = buildMixPageSchemas({
         </div>
 
         <h1 class="mt-4 text-3xl font-semibold tracking-tight text-[#171717] dark:text-white sm:text-4xl lg:text-5xl">
-          Farben Mischen Online Simulator &amp; Farbrechner
+          Farbmischer &amp; Pigment-Simulator
         </h1>
 
         <p class="mt-3 text-sm leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa] sm:text-base">
-          Herkömmliche Bildschirmtools mitteln RGB-Kanäle mathematisch zu schmutzigem Graubraun. Unser <strong class="text-[#171717] dark:text-white">Farben mischen Simulator</strong> berechnet echte Partikelabsorption und Lichtstreuung: Mischen Sie <span class="font-medium text-[#002185] dark:text-[#4d79ff]">Blau</span> und <span class="font-medium text-[#cda000] dark:text-[#ffd233]">Gelb</span> zu leuchtendem <span class="font-medium text-[#168a35] dark:text-[#47d169]">Grün</span> wie bei echter Künstlerfarbe.
+          Herkömmliche Bildschirmtools mitteln RGB-Kanäle mathematisch zu schmutzigem Graubraun. Dieses Werkzeug berechnet echte Partikelabsorption und Lichtstreuung: Mischen Sie <span class="font-medium text-[#002185] dark:text-[#4d79ff]">Blau</span> und <span class="font-medium text-[#cda000] dark:text-[#ffd233]">Gelb</span> zu leuchtendem <span class="font-medium text-[#168a35] dark:text-[#47d169]">Grün</span> wie bei echter Künstlerfarbe.
         </p>
 
         <JumpNav items={mixJumpLinks.de} ariaLabel="Schnellnavigation Farbmischer" />
@@ -96,39 +95,39 @@ const germanMixSchema = buildMixPageSchemas({
   <!-- Interactive Studio Component -->
   <MixerStudio lang="de" />
 
-  <!-- Educational Guide & Mixing Table in German -->
+  <!-- Reference Section -->
   <article class="border-t border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#0a0a0a] py-16 sm:py-24">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-14">
         <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#8f8f8f] dark:text-[#71717a]">Pigment-Optik &amp; Farbformeln</span>
         <h2 class="mt-2 text-3xl font-semibold tracking-tight text-[#171717] dark:text-white sm:text-4xl">
-          Der umfassende Leitfaden: Farben mischen, Mischtabelle und Farbrezepte
+          Pigmentphysik, Mischtabelle und Farbrezepte
         </h2>
         <p class="mt-3 text-base text-[#4d4d4d] dark:text-[#a1a1aa]">
-          Authentische subtraktive Farbmischung verstehen, Farbmischungen für Braun berechnen und CSS color-mix() Code generieren.
+          Authentische subtraktive Farbmischung verstehen, Braun-Verhältnisse berechnen und CSS color-mix() Code generieren.
         </p>
       </div>
 
       <div class="space-y-12 text-sm sm:text-base leading-relaxed text-[#374151] dark:text-[#d1d5db]">
         <section class="space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            1. Warum ein Farben mischen Simulator mit echter Pigmentphysik?
+            1. Warum ein Simulator mit echter Pigmentphysik?
           </h3>
           <p>
-            Wer mit Acrylfarben, Ölfarben, Aquarell oder Wandfarben arbeitet, weiß: Farbpartikel verhalten sich anders als Pixel auf dem Monitor. Das digitale Mischen auf dem Bildschirm ist additiv (Licht wird addiert). Beim physischen <strong>Farben mischen</strong> subtrahieren Pigmente jedoch Lichtwellen. 
+            Wer mit Acrylfarben, Ölfarben oder Aquarell arbeitet, weiß: Farbpartikel verhalten sich anders als Pixel auf dem Monitor. Das digitale Mischen auf dem Bildschirm ist additiv (Licht wird addiert). Beim physischen Farben mischen subtrahieren Pigmente jedoch Lichtwellen. 
           </p>
           <p>
-            Unser <strong>Farben mischen Simulator</strong> schließt diese Lücke. Durch Modellierung der optischen Absorptionskoeffizienten nach Kubelka-Munk erhalten Sie realistische Mischresultate, genaue Mischungsverhältnisse in Prozent und anwendungsbereiten Farbcode.
+            Unser Farbmischer schließt diese Lücke. Durch Modellierung der optischen Absorptionskoeffizienten nach Kubelka-Munk erhalten Sie realistische Resultate, genaue Verhältnisse in Prozent und anwendungsbereiten Farbcode.
           </p>
         </section>
 
-        <!-- Farben Mischen Tabelle -->
+        <!-- Mischtabelle -->
         <section id="mixing-table" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            2. Farben mischen Tabelle: Klassische Farbrezepte im Überblick
+            2. Mischtabelle: Klassische Farbrezepte im Überblick
           </h3>
           <p>
-            Nutzen Sie diese <strong>Farben mischen Tabelle</strong> (Mischtabelle) als Richtwert für Ihre künstlerischen Projekte und Wandfarben:
+            Nutzen Sie diese Mischtabelle als praktischen Richtwert für Ihre künstlerischen Projekte und Entwürfe:
           </p>
           <div class="overflow-x-auto rounded-xl border border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#111111] shadow-2xs">
             <table class="w-full text-left text-xs sm:text-sm">
@@ -164,13 +163,13 @@ const germanMixSchema = buildMixPageSchemas({
           </div>
         </section>
 
-        <!-- Farben Mischen Braun -->
+        <!-- Braun mischen -->
         <section id="mix-brown" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            3. Farben mischen Braun: Die besten Mischverhältnisse
+            3. Braun anmischen: Die besten Mischverhältnisse
           </h3>
           <p>
-            Die Suchanfrage <strong>"farben mischen braun"</strong> gehört zu den häufigsten Fragen in der Malkunst. Da Braun keine Grundfarbe ist, wird es immer aus mehreren Komponenten gemischt:
+            Da Braun keine eigene Grundfarbe ist, entsteht es in der Malerei immer aus mehreren Komponenten. Drei bewährte Rezepte für den Simulator:
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div class="rounded-xl border border-[#ebebeb] dark:border-[#222222] bg-[#fafafa] dark:bg-[#141414] p-4">
@@ -199,7 +198,7 @@ const germanMixSchema = buildMixPageSchemas({
         <!-- FAQs -->
         <section id="faq" class="scroll-mt-20 space-y-4 border-t border-[#ebebeb] dark:border-[#222222] pt-8">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            Häufig gestellte Fragen zum Farben Mischen
+            Häufig gestellte Fragen
           </h3>
           <div class="space-y-4">
             {germanMixFaqSchema.mainEntity.map(faq => (

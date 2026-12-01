@@ -37,7 +37,7 @@ const frenchMixFaqSchema = {
     },
     {
       '@type': 'Question',
-      'name': 'Peut-on obtenir du rouge ou du bleu par mélange de couleurs ? (Couleurs primaires)',
+      'name': 'Peut-on obtenir du rouge ou du bleu en mélangeant d\'autres teintes ?',
       'acceptedAnswer': {
         '@type': 'Answer',
         'text': 'En peinture classique et optique soustractive (RYB), le Rouge, le Bleu et le Jaune sont des couleurs primaires pures : elles ne peuvent pas être obtenues en mélangeant d\'autres pigments. En revanche, dans l\'imprimerie moderne (CMYK), le Rouge est produit en mélangeant le Magenta et le Jaune, tandis que le Bleu est obtenu par l\'union du Cyan et du Magenta. PigmentLab vous permet de tester ces deux principes physiquement.'
@@ -49,9 +49,9 @@ const frenchMixFaqSchema = {
 const frenchMixSchema = buildMixPageSchemas({
   lang: 'fr',
   url: 'https://pigmentlaboratory.com/fr/mix',
-  appName: 'PigmentLab Mélange de Couleur en Ligne — Tableau des Mélanges de Couleurs',
-  appDescription: 'Simulateur de mélange de couleur en ligne avec vraie physique soustractive. Tableau des mélanges de couleurs primaires, comment obtenir du marron, et générateur CSS color-mix().',
-  articleHeadline: 'Guide du Mélange Soustractif des Pigments (Kubelka-Munk) et Tableau des Couleurs',
+  appName: 'PigmentLab Simulateur de Mélange — Tableau des Mélanges',
+  appDescription: 'Simulateur en ligne avec vraie physique soustractive. Tableau des mélanges primaires, recettes pour obtenir du marron et générateur CSS color-mix().',
+  articleHeadline: 'Physique soustractive des pigments (Kubelka-Munk) et tableau des couleurs',
   articleDescription: 'Comment fonctionne le mélange soustractif des couleurs en physique optique, recettes pour obtenir du marron et équivalents CSS color-mix().',
   currency: 'EUR',
   faqSchema: frenchMixFaqSchema,
@@ -61,7 +61,6 @@ const frenchMixSchema = buildMixPageSchemas({
 <Layout
   title="Mélange de Couleur & Peinture — Tableau des Mélanges"
   description="Simulateur de mélange de couleur en ligne avec vraie physique optique. Tableau des mélanges de couleurs primaires, obtenir du marron et code CSS color-mix()."
-  keywords="mélange de couleur, melange de couleur, tableau des mélanges de couleurs, mélange de couleur primaire, tableau des mélanges de couleurs primaires, melange de couleur pour obtenir du marron, tableau des mélanges de couleurs jaune, tableau des mélanges de couleurs bleu, mélange de couleur teinture vêtement, tableau des mélanges de couleurs pdf"
   currentPath="/fr/mix"
   lang="fr"
   schema={frenchMixSchema}
@@ -85,7 +84,7 @@ const frenchMixSchema = buildMixPageSchemas({
         </h1>
 
         <p class="mt-3 text-sm leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa] sm:text-base">
-          Les outils classiques créent un gris terne en mélangeant les canaux RVB. Notre simulateur de <strong class="text-[#171717] dark:text-white">mélange de couleur</strong> reproduit l'absorption physique réelle des pigments : associez <span class="font-medium text-[#002185] dark:text-[#4d79ff]">Bleu</span> et <span class="font-medium text-[#cda000] dark:text-[#ffd233]">Jaune</span> pour obtenir un <span class="font-medium text-[#168a35] dark:text-[#47d169]">Vert</span> lumineux comme dans la vraie peinture.
+          Les outils classiques créent un gris terne en mélangeant les canaux RVB. Cet outil reproduit l'absorption physique réelle des pigments : associez <span class="font-medium text-[#002185] dark:text-[#4d79ff]">Bleu</span> et <span class="font-medium text-[#cda000] dark:text-[#ffd233]">Jaune</span> pour obtenir un <span class="font-medium text-[#168a35] dark:text-[#47d169]">Vert</span> lumineux comme dans la vraie peinture.
         </p>
         <JumpNav items={mixJumpLinks.fr} ariaLabel="Navigation rapide" />
       </div>
@@ -95,39 +94,39 @@ const frenchMixSchema = buildMixPageSchemas({
   <!-- Interactive Studio Component -->
   <MixerStudio lang="fr" />
 
-  <!-- Educational Guide in French -->
+  <!-- Reference Section in French -->
   <article class="border-t border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#0a0a0a] py-16 sm:py-24">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-14">
         <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#8f8f8f] dark:text-[#71717a]">Optique des Pigments &amp; Recettes</span>
         <h2 class="mt-2 text-3xl font-semibold tracking-tight text-[#171717] dark:text-white sm:text-4xl">
-          Tableau des mélanges de couleurs et guide des mélanges primaires
+          Tableau des mélanges et physique des couleurs primaires
         </h2>
         <p class="mt-3 text-base text-[#4d4d4d] dark:text-[#a1a1aa]">
-          Comprendre le mélange de couleur primaire, obtenir du marron parfait et utiliser le tableau pour la peinture ou la teinture vêtement.
+          Comprendre la synthèse soustractive, obtenir un marron naturel et utiliser le tableau de référence pour la peinture artistique ou le design numérique.
         </p>
       </div>
 
       <div class="space-y-12 text-sm sm:text-base leading-relaxed text-[#374151] dark:text-[#d1d5db]">
         <section class="space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            1. Pourquoi utiliser un simulateur de mélange de couleur à physique réelle ?
+            1. Pourquoi utiliser un simulateur à physique soustractive ?
           </h3>
           <p>
-            En peinture comme en teinture de tissu, les pigments absorbent les longueurs d'onde lumineuses au lieu d'en émettre. Lorsqu'on effectue un <strong>mélange de couleur</strong> sur un écran classique avec les canaux RVB, le calcul donne une moyenne grise désagréable (#808040).
+            En peinture acrylique, à l'huile ou à l'aquarelle, les pigments absorbent certaines longueurs d'onde lumineuses au lieu d'en émettre. Lorsqu'on combine des teintes sur un écran classique avec les canaux RVB, le calcul donne une moyenne grise désagréable (#808040).
           </p>
           <p>
-            Notre outil de <strong>mélange de couleur</strong> s'appuie sur la théorie optique de Kubelka-Munk pour calculer la diffusion de la lumière entre particules, délivrant des teintes vibrantes et exactes.
+            PigmentLab s'appuie sur la théorie optique de Kubelka-Munk pour calculer la diffusion de la lumière entre particules, délivrant des nuances vibrantes et réalistes.
           </p>
         </section>
 
         <!-- Tableau des mélanges de couleurs -->
         <section id="mixing-table" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            2. Tableau des mélanges de couleurs primaires
+            2. Tableau des combinaisons de couleurs primaires
           </h3>
           <p>
-            Voici le <strong>tableau des mélanges de couleurs</strong> de base pour artistes, bricoleurs et designers :
+            Voici un aperçu des mélanges de base pour artistes, illustrateurs et designers :
           </p>
           <div class="overflow-x-auto rounded-xl border border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#111111] shadow-2xs">
             <table class="w-full text-left text-xs sm:text-sm">
@@ -163,13 +162,13 @@ const frenchMixSchema = buildMixPageSchemas({
           </div>
         </section>
 
-        <!-- Mélange de couleur pour obtenir du marron -->
+        <!-- Obtenir du marron -->
         <section id="mix-brown" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            3. Mélange de couleur pour obtenir du marron
+            3. Comment obtenir du marron avec des pigments
           </h3>
           <p>
-            Pour la question fréquente <strong>"melange de couleur pour obtenir du marron"</strong>, voici les 3 techniques les plus efficaces :
+            Le marron n'étant pas une teinte primaire, il s'obtient en équilibrant plusieurs pigments. Voici trois techniques fiables à tester dans le simulateur :
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div class="rounded-xl border border-[#ebebeb] dark:border-[#222222] bg-[#fafafa] dark:bg-[#141414] p-4">

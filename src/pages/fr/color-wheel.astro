@@ -13,34 +13,34 @@ const frenchFaqSchema = {
   'mainEntity': [
     {
       '@type': 'Question',
-      'name': 'Qu\'est-ce qu\'une roue chromatique en ligne gratuit ?',
+      'name': 'Qu\'est-ce qu\'une roue chromatique interactive ?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Une roue chromatique en ligne gratuit est un outil interactif représentant le spectre visible sous forme de cercle géométrique. Elle permet aux artistes et designers de sélectionner des teintes, d\'ajuster la saturation et de calculer des harmonies comme la roue couleur complémentaire ou les triades.'
+        'text': 'C\'est un outil visuel qui organise le spectre visible en un cercle géométrique de 360°. Il permet aux artistes et designers de choisir une teinte de base, d\'ajuster la saturation et de calculer des harmonies comme les complémentaires ou les triades.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'Comment cet outil se compare-t-il à d\'autres roues chromatiques en ligne comme Adobe ?',
+      'name': 'Comment cet outil se compare-t-il à Adobe Color ?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Contrairement aux roues chromatiques classiques comme celle d\'Adobe qui s\'appuient principalement sur des angles RVB additifs et requièrent un compte pour enregistrer vos palettes, PigmentLab permet de basculer en 1 clic vers le cercle chromatique de Johannes Itten (RYB), intègre le test de contraste WCAG 2.1 AA/AAA et reste 100% gratuit sans inscription.'
+        'text': 'Contrairement à d\'autres outils comme Adobe Color qui s\'appuient principalement sur des angles RVB additifs et requièrent un compte pour enregistrer vos palettes, PigmentLab permet de basculer en 1 clic vers le cercle de Johannes Itten (RYB), intègre le test de contraste WCAG 2.1 AA/AAA et reste 100% gratuit sans inscription.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'Comment trouver une roue chromatique couleur complémentaire ?',
+      'name': 'Comment fonctionnent les couleurs complémentaires ?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Dans notre roue chromatique, les couleurs complémentaires se situent exactement à 180° l\'une de l\'autre. Elles créent un contraste simultané maximal idéal pour les boutons d\'appel à l\'action et l\'identité visuelle.'
+        'text': 'Les teintes complémentaires se situent exactement à 180° l\'une de l\'autre sur le cercle. Elles créent un contraste simultané maximal idéal pour les boutons d\'appel à l\'action et l\'identité visuelle.'
       }
     },
     {
       '@type': 'Question',
-      'name': 'Comment utiliser une roue chromatique pour créer une palette harmonieuse ?',
+      'name': 'Comment créer une palette harmonieuse avec cet outil ?',
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': 'Pour utiliser la roue chromatique, choisissez d\'abord une couleur principale sur le cercle, puis sélectionnez une règle d\'harmonie : les complémentaires (opposées à 180° pour un contraste fort), les analogues (teintes voisines pour une ambiance calme) ou les triadiques (triangle équilatéral à 120° pour une palette vivante). Dans PigmentLab, les codes HEX, les nuances d\'ombre et les ratios WCAG s\'affichent instantanément.'
+        'text': 'Choisissez d\'abord une teinte principale sur le cercle, puis sélectionnez une règle d\'harmonie : complémentaires (opposées à 180° pour un contraste fort), analogues (teintes voisines pour une ambiance calme) ou triadiques (triangle équilatéral à 120° pour une palette vivante). Les codes HEX, nuances d\'ombre et ratios WCAG s\'affichent instantanément.'
       }
     }
   ]
@@ -49,10 +49,10 @@ const frenchFaqSchema = {
 const frenchWheelSchema = buildWheelPageSchemas({
   lang: 'fr',
   url: 'https://pigmentlaboratory.com/fr/color-wheel',
-  appName: 'PigmentLab Roue Chromatique en Ligne Gratuite — Cercle Chromatique Itten',
-  appDescription: 'Roue chromatique en ligne gratuit et cercle chromatique de Johannes Itten (RYB) & RGB. Roue couleur complémentaire, générateur de palettes et contrôle du contraste WCAG.',
-  articleHeadline: 'Cercle Chromatique de Johannes Itten (RYB) vs. Roue RGB — Guide',
-  articleDescription: 'Comparaison entre le cercle chromatique Bauhaus d’Itten à 12 teintes et l’espace RVB numérique, harmonies complémentaires et contraste WCAG 2.1.',
+  appName: 'PigmentLab Roue Chromatique — Cercle de Johannes Itten',
+  appDescription: 'Roue chromatique interactive et cercle de Johannes Itten (RYB) & RGB. Couleurs complémentaires, générateur de palettes et contrôle du contraste WCAG.',
+  articleHeadline: 'Cercle de Johannes Itten (RYB) vs. Roue RGB — Référence',
+  articleDescription: 'Comparaison entre le cercle Bauhaus d’Itten à 12 teintes et l’espace RVB numérique, harmonies complémentaires et contraste WCAG 2.1.',
   currency: 'EUR',
   faqSchema: frenchFaqSchema,
 });
@@ -61,7 +61,6 @@ const frenchWheelSchema = buildWheelPageSchemas({
 <Layout
   title="Roue Chromatique en Ligne Gratuite — Cercle & Couleurs"
   description="Roue chromatique en ligne gratuite et cercle chromatique RYB/RVB. Palette de couleurs complémentaires, contrastes WCAG, sans inscription et gratuit."
-  keywords="roue chromatique, roue couleur complémentaire, roue chromatique en ligne gratuit, roue chromatique des couleurs, roue chromatique couleur, roue chromatique couleur complémentaire, roue chromatique ryb, cercle chromatique en ligne, roue chromatique en ligne, roue chromatique photoshop"
   currentPath="/fr/color-wheel"
   lang="fr"
   schema={frenchWheelSchema}
@@ -101,29 +100,29 @@ const frenchWheelSchema = buildWheelPageSchemas({
       <div class="text-center mb-14">
         <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#8f8f8f] dark:text-[#71717a]">Théorie des Couleurs &amp; Design</span>
         <h2 class="mt-2 text-3xl font-semibold tracking-tight text-[#171717] dark:text-white sm:text-4xl">
-          Le guide complet de la roue chromatique et des couleurs complémentaires
+          Modèle de Johannes Itten (RYB) et espace RGB numérique
         </h2>
         <p class="mt-3 text-base text-[#4d4d4d] dark:text-[#a1a1aa]">
-          Comprendre le cercle chromatique des couleurs, calculer les harmonies complémentaires et choisir entre le modèle Itten et le modèle numérique.
+          Comprendre les harmonies géométriques, calculer les complémentaires et choisir entre le modèle Itten et le modèle numérique.
         </p>
       </div>
 
       <div class="space-y-12 text-sm sm:text-base leading-relaxed text-[#374151] dark:text-[#d1d5db]">
         <section class="space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            1. Qu'est-ce qu'une roue chromatique et pourquoi l'utiliser en ligne ?
+            1. Principes du cercle chromatique interactif
           </h3>
           <p>
-            La <strong>roue chromatique</strong> (ou cercle chromatique) est l'outil fondamental de la théorie de la couleur. Conçue à l'origine par Isaac Newton puis perfectionnée par Goethe et le maître du Bauhaus Johannes Itten, la <strong>roue chromatique des couleurs</strong> organise le spectre de la lumière visible en un cercle continu de 360 degrés.
+            Conçue à l'origine par Isaac Newton puis perfectionnée par Goethe et le maître du Bauhaus Johannes Itten, la roue chromatique organise le spectre de la lumière visible en un cercle continu de 360 degrés.
           </p>
           <p>
-            Notre <strong>roue chromatique en ligne gratuit</strong> permet aux graphistes, peintres et webdesigners de composer des palettes équilibrées sans calcul complexe. Elle calcule automatiquement les teintes secondaires et tertiaires à partir de n'importe quelle couleur de départ.
+            Cet outil permet aux graphistes, peintres et webdesigners de composer des palettes équilibrées sans calcul complexe, en générant automatiquement les teintes secondaires et tertiaires à partir de n'importe quelle couleur de départ.
           </p>
         </section>
 
         <section id="itten-vs-rgb" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            2. Le cercle chromatique des 12 teintes : Modèle Itten (RYB) vs. Écran numérique (RGB)
+            2. Les 12 teintes : Modèle Itten (RYB) vs. Écran numérique (RGB)
           </h3>
           <p>
             Le positionnement géométrique des opposés varie profondément entre l'art traditionnel et les écrans numériques :
@@ -164,10 +163,10 @@ const frenchWheelSchema = buildWheelPageSchemas({
 
         <section id="harmonies" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            3. Roue couleur complémentaire et contraste simultané
+            3. Couleurs complémentaires et contraste simultané
           </h3>
           <p>
-            La <strong>roue couleur complémentaire</strong> associe deux teintes diamétralement opposées (180 degrés). Placée côte à côte, une paire complémentaire intensifie la saturation perçue de chaque couleur grâce au phénomène de contraste simultané. Idéal pour attirer l'attention sur un bouton d'action ou un logo.
+            Une paire complémentaire associe deux teintes diamétralement opposées à 180 degrés. Placées côte à côte, elles intensifient leur saturation perçue grâce au phénomène de contraste simultané — idéal pour attirer l'attention sur un bouton d'action ou un logo.
           </p>
         </section>
 

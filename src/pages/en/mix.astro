@@ -49,10 +49,10 @@ const mixFaqSchema = {
 const pageSchema = buildMixPageSchemas({
   lang: 'en',
   url: 'https://pigmentlaboratory.com/en/mix',
-  appName: 'PigmentLab Color Mixer Online & Hex Color Mixer',
-  appDescription: 'Free online color mixer and hex color mixer with realistic pigment physics. Blend colors with authentic subtractive absorption so Blue + Yellow yields Green. Supports OKLCH, RGB, and CMYK.',
-  articleHeadline: 'The Complete Guide to Online Color Mixing & Hex Color Generators',
-  articleDescription: 'Discover authentic subtractive pigment blending using Kubelka-Munk theory, mix custom hex codes, and export production-ready CSS color-mix() code.',
+  appName: 'PigmentLab Paint & Hex Color Mixer',
+  appDescription: 'Free interactive mixing studio with realistic pigment physics. Blend colors with authentic subtractive absorption so Blue + Yellow yields Green. Supports OKLCH, RGB, and CMYK.',
+  articleHeadline: 'Subtractive Pigment Physics & Mixing Reference',
+  articleDescription: 'How Kubelka-Munk pigment blending differs from RGB averaging, primary mixing results, and CSS color-mix() export.',
   currency: 'USD',
   faqSchema: mixFaqSchema,
 });
@@ -61,7 +61,6 @@ const pageSchema = buildMixPageSchemas({
 <Layout
   title="Color Mixer Online — Paint & Hex Color Blending"
   description="Free online color mixer with realistic pigment physics. Blend paint colors with sliders, get mixing formulas, and generate CSS color-mix() code."
-  keywords="color mixer, color mixer online, online color mixer, color mixer generator, hex color mixer, paint mixer, kubelka munk, real color mixing, css color mix"
   currentPath="/en/mix"
   lang="en"
   schema={pageSchema}
@@ -81,11 +80,11 @@ const pageSchema = buildMixPageSchemas({
         </div>
 
         <h1 class="mt-4 text-3xl font-semibold tracking-tight text-[#171717] dark:text-white sm:text-4xl lg:text-5xl">
-          Real Color Mixer Online & Hex Color Mixer
+          Real Paint &amp; Hex Color Mixer
         </h1>
 
         <p class="mt-3 text-sm leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa] sm:text-base">
-          Standard screen tools average RGB channels into dirty brownish-grey. Our <strong class="text-[#171717] dark:text-white">online color mixer</strong> and <strong class="text-[#171717] dark:text-white">color mixer generator</strong> simulates true pigment absorption and light scattering — blend <span class="font-medium text-[#002185] dark:text-[#4d79ff]">Blue</span> and <span class="font-medium text-[#cda000] dark:text-[#ffd233]">Yellow</span> to get vibrant <span class="font-medium text-[#168a35] dark:text-[#47d169]">Green</span> like real physical paint.
+          Standard screen tools average RGB channels into dirty brownish-grey. PigmentLab simulates true pigment absorption and light scattering — blend <span class="font-medium text-[#002185] dark:text-[#4d79ff]">Blue</span> and <span class="font-medium text-[#cda000] dark:text-[#ffd233]">Yellow</span> to get vibrant <span class="font-medium text-[#168a35] dark:text-[#47d169]">Green</span> like real physical paint.
         </p>
 
         <JumpNav items={mixJumpLinks.en} ariaLabel="Color mixer quick navigation" />
@@ -96,29 +95,29 @@ const pageSchema = buildMixPageSchemas({
   <!-- Interactive Studio Component -->
   <MixerStudio lang="en" />
 
-  <!-- Educational Guide & SEO Section -->
+  <!-- Reference Section -->
   <article class="border-t border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#0a0a0a] py-16 sm:py-24">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-14">
-        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#8f8f8f] dark:text-[#71717a]">Pigment Science & Code Generation</span>
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-[#8f8f8f] dark:text-[#71717a]">Pigment Science &amp; Code Generation</span>
         <h2 class="mt-2 text-3xl font-semibold tracking-tight text-[#171717] dark:text-white sm:text-4xl">
-          The Complete Guide to Online Color Mixing & Hex Color Generators
+          Pigment Physics &amp; Mixing Reference
         </h2>
         <p class="mt-3 text-base text-[#4d4d4d] dark:text-[#a1a1aa]">
-          Discover authentic subtractive pigment blending, mix custom hex codes, and export production-ready CSS color-mix() code.
+          How subtractive pigment blending works under Kubelka-Munk optics and how to export production-ready CSS color-mix() code.
         </p>
       </div>
 
       <div class="space-y-12 text-sm sm:text-base leading-relaxed text-[#374151] dark:text-[#d1d5db]">
         <section id="pigment-physics" class="scroll-mt-20 space-y-4">
           <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-            1. Why Use an Online Color Mixer with Real Pigment Physics?
+            1. Why Use Subtractive Pigment Physics?
           </h3>
           <p>
-            An <strong>online color mixer</strong> is an essential tool for painters, crafters, graphic designers, and front-end developers who need to forecast how two or more colors combine. However, almost all standard digital graphics editors and web color tools suffer from a serious limitation: they mix colors using linear RGB channel averaging. When you attempt to blend pure blue and bright yellow in an RGB tool, the mathematical average lands on a dull, lifeless, muddy brownish-grey (#808040).
+            Painters, illustrators, and front-end developers often need to forecast how two or more colors combine. However, almost all standard digital graphics editors mix colors using linear RGB channel averaging. When you blend pure blue and bright yellow in an RGB tool, the mathematical average lands on a dull, muddy brownish-grey (#808040).
           </p>
           <p>
-            Our <strong>color mixer online</strong> solves this problem by simulating physical pigment behavior through subtractive color physics. By accounting for the physical absorption and scattering of light waves, our <strong>hex color mixer</strong> ensures that blending blue and yellow yields radiant, authentic Green (#3D933E)—exactly like mixing oil or acrylic paints on a wooden palette.
+            This workspace solves that limitation by simulating physical pigment behavior through subtractive color optics. By modeling how particles absorb and scatter specific light wavelengths, blending blue and yellow yields radiant, authentic Green (#3D933E)—just like mixing oil or acrylic paints on a wooden palette.
           </p>
         </section>
 

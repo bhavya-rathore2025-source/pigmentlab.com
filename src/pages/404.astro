@@ -92,33 +92,6 @@ import Layout from '../layouts/Layout.astro';
             <span>Go Back</span>
           </button>
         </div>
-
-        <!-- Quick Jump Form -->
-        <div class="mt-8 pt-8 border-t border-[#ebebeb] dark:border-[#222222] max-w-md mx-auto">
-          <label for="color-jump-input" class="block text-xs font-mono font-medium text-[#71717a] dark:text-[#a1a1aa] mb-2 uppercase tracking-wider">
-            Quick Jump to Paint Mixer
-          </label>
-          <form
-            id="quick-jump-form"
-            class="flex items-center gap-2"
-            onsubmit="event.preventDefault(); const val = document.getElementById('color-jump-input').value.trim(); window.location.href = val ? '/mix?color=' + encodeURIComponent(val) : '/mix';"
-          >
-            <div class="relative flex-1">
-              <input
-                id="color-jump-input"
-                type="text"
-                placeholder="Enter hex or paint name (e.g. #0047AB, Ultramarine)..."
-                class="w-full rounded-xl border border-[#ebebeb] dark:border-[#2e2e2e] bg-[#fafafa] dark:bg-[#141414] px-3.5 py-2 text-xs sm:text-sm text-[#171717] dark:text-white placeholder-[#8f8f8f] focus:border-[#171717] focus:outline-none dark:focus:border-white transition-colors"
-              />
-            </div>
-            <button
-              type="submit"
-              class="rounded-xl bg-[#171717] hover:bg-[#333333] text-white dark:bg-[#ededed] dark:text-black dark:hover:bg-white px-3.5 py-2 text-xs sm:text-sm font-medium transition-colors shrink-0"
-            >
-              Mix Color
-            </button>
-          </form>
-        </div>
       </div>
 
       <!-- Helpful Destinations Grid -->

@@ -15,7 +15,6 @@ export interface HomepageStandardItem {
 export interface HomepageData {
   metaTitle: string;
   metaDescription: string;
-  metaKeywords: string;
   heroEyebrow: string;
   heroHeading: string;
   heroParagraph: string;
@@ -66,7 +65,6 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
   de: {
     metaTitle: 'PigmentLab — Subtraktive Farbphysik & Johannes Itten Farblehre',
     metaDescription: 'Online-Farbplattform mit echter subtraktiver Pigmentabsorption nach Kubelka-Munk und Johannes Itten Farblehre. Kostenlose wissenschaftliche Farbwerkzeuge.',
-    metaKeywords: 'pigmentlab, pigment lab, subtraktive farbphysik, farbwissenschaft suite, pigmentoptik, farblabor online, kubelka munk simulator, itten bauhaus farbtheorie, farbwerkzeuge',
     heroEyebrow: 'Optische subtraktive Farbphysik & Bauhaus Farblehre',
     heroHeading: 'Farbwissenschaft mit echten physikalischen Pigmenten',
     heroParagraph: 'Digitale Bildschirmwerkzeuge mitteln RGB-Lichtkanäle linear, wodurch Mischungen zu trübem Graubraun verblassen. PigmentLab simuliert physikalische Lichtabsorption und die klassische Bauhaus-Farblehre nach Johannes Itten — für lebendige, authentische Farbpaletten.',
@@ -157,7 +155,6 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
   en: {
     metaTitle: 'PigmentLab — Subtractive Color Physics & Johannes Itten Theory',
     metaDescription: 'Online color science suite modeling physical Kubelka-Munk pigment absorption and Johannes Itten Bauhaus color theory. Free optical tools for creators.',
-    metaKeywords: 'pigmentlab, pigment lab, subtractive color physics, color science suite, pigment optics, kubelka munk simulator, itten bauhaus color theory, color suite',
     heroEyebrow: 'Optical Subtractive Science & Classical Theory',
     heroHeading: 'Color Science Built on Real Physical Pigments',
     heroParagraph: 'Standard digital screen tools linearly average RGB light channels, turning mixtures into dull brownish-grey. PigmentLab models physical particle absorption and classical Bauhaus color theory—delivering vibrant, authentic color palettes for artists, UI designers, and educators.',
@@ -248,7 +245,6 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
   fr: {
     metaTitle: 'PigmentLab — Physique des Couleurs & Théorie Bauhaus',
     metaDescription: 'Suite de science des couleurs basée sur l\'absorption soustractive des pigments selon Kubelka-Munk et la théorie des couleurs de Johannes Itten.',
-    metaKeywords: 'pigmentlab, suite science des couleurs, physique soustractive, optique des pigments, kubelka munk, theorie bauhaus johannes itten, plateforme outils couleur',
     heroEyebrow: 'Science Optique Soustractive & Théorie Bauhaus',
     heroHeading: 'La science des couleurs avec de vrais pigments physiques',
     heroParagraph: 'Les outils numériques habituels calculent une moyenne linéaire RVB qui transforme les mélanges en gris terne. PigmentLab modélise l\'absorption des particules réelles et la théorie classique des couleurs du Bauhaus de Johannes Itten.',
@@ -339,7 +335,6 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
   pt: {
     metaTitle: 'PigmentLab — Física de Cores & Teoria Bauhaus de Itten',
     metaDescription: 'Suíte de ciência das cores modelando absorção física de pigmentos segundo Kubelka-Munk e a teoria Bauhaus de Johannes Itten.',
-    metaKeywords: 'pigmentlab, suite de ciencia das cores, fisica de cores subtrativas, optica de pigmentos, kubelka munk, teoria bauhaus johannes itten, plataforma de cores',
     heroEyebrow: 'Ciência Óptica Subtrativa & Teoria Clássica Bauhaus',
     heroHeading: 'Ciência das cores construída com pigmentos físicos reais',
     heroParagraph: 'Ferramentas digitais comuns fazem a média linear de canais RGB, resultando em misturas cinzentas e sem vida. O PigmentLab simula a absorção física da luz e a clássica teoria Bauhaus de Johannes Itten.',
@@ -430,7 +425,6 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
   es: {
     metaTitle: 'PigmentLab — Física de Color & Teoría Bauhaus de Itten',
     metaDescription: 'Plataforma de ciencia del color con absorción física de pigmentos según Kubelka-Munk y teoría del color de Johannes Itten. Herramientas gratuitas.',
-    metaKeywords: 'pigmentlab, suite de ciencia del color, fisica de color sustractivo, optica de pigmentos, kubelka munk, teoria bauhaus johannes itten, plataforma de color',
     heroEyebrow: 'Ciencia Óptica Sustractiva & Teoría Clásica Bauhaus',
     heroHeading: 'Ciencia del color construida con pigmentos físicos reales',
     heroParagraph: 'Las herramientas digitales habituales promedian linealmente los canales RGB, convirtiendo las mezclas en tonos grisáceos apagados. PigmentLab modela la absorción física de partículas y la teoría clásica de Johannes Itten.',
@@ -521,7 +515,6 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
   ru: {
     metaTitle: 'PigmentLab — Субтрактивная физика цвета & теория Баухауса',
     metaDescription: 'Комплекс инструментов физики цвета: спектральная абсорбция Кубелки-Мунка и теория цвета Баухауса Иоганнеса Иттена. Бесплатные оптические инструменты.',
-    metaKeywords: 'pigmentlab, комплекс колористики, субтрактивная физика цвета, спектральная оптика пигментов, теория кубелки мунка, теория баухауса иттен, инструменты цвета',
     heroEyebrow: 'Субтрактивная оптика & классическая теория Баухауса',
     heroHeading: 'Колористика на основе реальных физических пигментов',
     heroParagraph: 'Обычные цифровые экраны линейно усредняют каналы RGB, превращая смеси в грязно-серый оттенок. PigmentLab моделирует реальное поглощение света частицами и классическую теорию Баухауса Иоганнеса Иттена.',
@@ -612,7 +605,6 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
   ja: {
     metaTitle: 'PigmentLab — 本格的な減法混色と色彩科学のオンラインツール',
     metaDescription: '物理的な減法混色（クベルカ・ムンク理論）とヨハネス・イッテンのバウハウス色彩論を融合したオンライン色彩ツール。絵の具の光学シミュレーションと12色相環配色を提供。',
-    metaKeywords: 'pigmentlab, ピグメントラボ, 色彩ツール, 減法混色, 色彩科学, クベルカ・ムンク, イッテン色彩論, 絵の具シミュレーション, カラーパレット',
     heroEyebrow: '物理的な減法混色光学 ＆ バウハウス色彩理論',
     heroHeading: '本物の絵の具の光学物理を再現する色彩科学プラットフォーム',
     heroParagraph: '一般的なデジタル画面ツールはRGBの光を単純平均するため、絵の具を混ぜると濁った灰色になってしまいます。PigmentLabは光の波長吸収（クベルカ・ムンク理論）とヨハネス・イッテンの12色相環理論をシミュレートし、生き生きとした本物の発色と美しい配色を実現します。',
