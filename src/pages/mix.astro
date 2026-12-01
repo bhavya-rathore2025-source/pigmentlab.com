@@ -1,10 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import MixerStudio from '../components/MixerStudio.astro';
-import JumpNav from '../components/JumpNav.astro';
 import ModularToolSections from '../components/ModularToolSections.astro';
 import ExploreColorTools from '../components/ExploreColorTools.astro';
-import { mixJumpLinks } from '../i18n/toolGuides';
 import { buildMixPageSchemas } from '../utils/seoSchema';
 
 const germanMixFaqSchema = {
@@ -87,7 +85,6 @@ const germanMixSchema = buildMixPageSchemas({
           Herkömmliche Bildschirmtools mitteln RGB-Kanäle mathematisch zu schmutzigem Graubraun. Dieses Werkzeug berechnet echte Partikelabsorption und Lichtstreuung: Mischen Sie <span class="font-medium text-[#002185] dark:text-[#4d79ff]">Blau</span> und <span class="font-medium text-[#cda000] dark:text-[#ffd233]">Gelb</span> zu leuchtendem <span class="font-medium text-[#168a35] dark:text-[#47d169]">Grün</span> wie bei echter Künstlerfarbe.
         </p>
 
-        <JumpNav items={mixJumpLinks.de} ariaLabel="Schnellnavigation Farbmischer" />
       </div>
     </div>
   </section>

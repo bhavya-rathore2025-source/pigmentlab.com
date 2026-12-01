@@ -1,10 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import MixerStudio from '../../components/MixerStudio.astro';
-import JumpNav from '../../components/JumpNav.astro';
 import ModularToolSections from '../../components/ModularToolSections.astro';
 import ExploreColorTools from '../../components/ExploreColorTools.astro';
-import { mixJumpLinks } from '../../i18n/toolGuides';
 import { buildMixPageSchemas } from '../../utils/seoSchema';
 
 const mixFaqSchema = {
@@ -95,7 +93,6 @@ const pageSchema = buildMixPageSchemas({
           一般的な画面ツールはRGBの光を単純平均するため、青と黄色を合わせると濁った灰色になります。本ツールは光の波長吸収（クベルカ・ムンク理論）に基づく絵の具の物理光学と、画面のRGB・OKLCHを切り替えながら試せるスタジオです。<span class="font-medium text-[#002185] dark:text-[#4d79ff]">青</span>と<span class="font-medium text-[#cda000] dark:text-[#ffd233]">黄</span>から、本物の絵の具と同じ鮮やかな<span class="font-medium text-[#168a35] dark:text-[#47d169]">緑</span>を再現します。
         </p>
 
-        <JumpNav items={mixJumpLinks.ja} ariaLabel="セクションナビゲーション" />
       </div>
     </div>
   </section>

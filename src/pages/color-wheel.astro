@@ -1,11 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import ColorWheelStudio from '../components/ColorWheelStudio.astro';
-import JumpNav from '../components/JumpNav.astro';
 import ModularToolSections from '../components/ModularToolSections.astro';
 import ExploreColorTools from '../components/ExploreColorTools.astro';
 import { buildWheelPageSchemas } from '../utils/seoSchema';
-import { wheelJumpLinks } from '../i18n/toolGuides';
 
 const germanFaqSchema = {
   '@context': 'https://schema.org',
@@ -94,7 +92,6 @@ const germanPageSchema = buildWheelPageSchemas({
         <p class="mt-3 text-sm leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa] sm:text-base">
           Herkömmliche digitale Werkzeuge nutzen meist lediglich RGB-Bildschirmwinkel (Rot gegenüber Cyan). PigmentLab bietet einen 1-Klick-Wechsel zum klassischen <strong class="text-[#171717] dark:text-white">Künstler-System nach Johannes Itten (Bauhaus RYB)</strong>, bei dem <span class="text-[#c41e3a] font-semibold">Rot</span> gegenüber von <span class="text-[#14b82a] font-semibold">Grün</span> liegt — perfekt für Kunst, UI-Design und Farbtheorie.
         </p>
-        <JumpNav items={wheelJumpLinks.de} ariaLabel="Schnellnavigation" />
       </div>
     </div>
   </section>

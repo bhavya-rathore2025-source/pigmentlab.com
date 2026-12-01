@@ -99,51 +99,5 @@ const harmonyGuide = includeHarmonyGuide ? extraWheelHarmonySections[lang] : und
   </ol>
 </section>
 
-<!-- Persona Targeting Grid -->
-<section id="who-uses" class="scroll-mt-20 space-y-4">
-  <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-    {copy.whoUsesTitle}
-  </h3>
-  <p class="text-sm sm:text-base text-[#4d4d4d] dark:text-[#a1a1aa]">
-    {copy.whoUsesIntro}
-  </p>
-  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-    {
-      copy.personas.map((persona) => (
-        <div class="rounded-xl border border-[#ebebeb] bg-[#fafafa] p-4 dark:border-[#222222] dark:bg-[#141414]">
-          <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0070f3] dark:text-[#3291ff]">
-            {persona.badge}
-          </span>
-          <h4 class="mt-1 text-sm font-semibold text-[#171717] dark:text-white">
-            {persona.title}
-          </h4>
-          <p class="mt-1.5 text-xs leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa]">
-            {persona.description}
-          </p>
-        </div>
-      ))
-    }
-  </div>
-</section>
-
-<!-- Key Benefits Checklist -->
-<section id="benefits" class="scroll-mt-20 space-y-4">
-  <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-[#111827] dark:text-white">
-    {copy.benefitsTitle}
-  </h3>
-  <ul class="space-y-2 text-sm sm:text-base text-[#374151] dark:text-[#d1d5db]">
-    {
-      copy.benefits.map((benefit) => (
-        <li class="flex items-start gap-2.5">
-          <span class="mt-1 inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-[10px] font-bold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-400">
-            ✓
-          </span>
-          <span>{benefit}</span>
-        </li>
-      ))
-    }
-  </ul>
-</section>
-
 <!-- Authoritative Scientific References & Standards -->
 <ScientificReferences lang={lang} topic={tool} sectionId="sources" />

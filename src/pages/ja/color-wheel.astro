@@ -1,11 +1,9 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import ColorWheelStudio from '../../components/ColorWheelStudio.astro';
-import JumpNav from '../../components/JumpNav.astro';
 import ModularToolSections from '../../components/ModularToolSections.astro';
 import ExploreColorTools from '../../components/ExploreColorTools.astro';
 import { buildWheelPageSchemas } from '../../utils/seoSchema';
-import { wheelJumpLinks } from '../../i18n/toolGuides';
 
 const colorWheelFaqSchema = {
   '@context': 'https://schema.org',
@@ -111,7 +109,6 @@ const pageSchema = buildWheelPageSchemas({
           一般的なデジタルツールはRGB角度（赤の対面がシアン）のみを使用することが多いですが、PigmentLabは芸術家やデザイナーに親しまれてきた伝統的な<strong class="text-[#171717] dark:text-white">ヨハネス・イッテンのバウハウスRYBモデル</strong>（<span class="text-[#c41e3a] font-semibold">赤</span>の対面が<span class="text-[#14b82a] font-semibold">緑</span>）と、Web標準のデジタルRGBホイールを1クリックで切り替えられます。
         </p>
 
-        <JumpNav items={wheelJumpLinks.ja} ariaLabel="セクションナビゲーション" />
       </div>
     </div>
   </section>

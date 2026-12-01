@@ -1,10 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import MixerStudio from '../../components/MixerStudio.astro';
-import JumpNav from '../../components/JumpNav.astro';
 import ModularToolSections from '../../components/ModularToolSections.astro';
 import ExploreColorTools from '../../components/ExploreColorTools.astro';
-import { mixJumpLinks } from '../../i18n/toolGuides';
 import { buildMixPageSchemas } from '../../utils/seoSchema';
 
 const mixFaqSchema = {
@@ -87,7 +85,6 @@ const pageSchema = buildMixPageSchemas({
           Standard screen tools average RGB channels into dirty brownish-grey. PigmentLab simulates true pigment absorption and light scattering — blend <span class="font-medium text-[#002185] dark:text-[#4d79ff]">Blue</span> and <span class="font-medium text-[#cda000] dark:text-[#ffd233]">Yellow</span> to get vibrant <span class="font-medium text-[#168a35] dark:text-[#47d169]">Green</span> like real physical paint.
         </p>
 
-        <JumpNav items={mixJumpLinks.en} ariaLabel="Color mixer quick navigation" />
       </div>
     </div>
   </section>

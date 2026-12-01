@@ -1,11 +1,9 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import ColorWheelStudio from '../../components/ColorWheelStudio.astro';
-import JumpNav from '../../components/JumpNav.astro';
 import ModularToolSections from '../../components/ModularToolSections.astro';
 import ExploreColorTools from '../../components/ExploreColorTools.astro';
 import { buildWheelPageSchemas } from '../../utils/seoSchema';
-import { wheelJumpLinks } from '../../i18n/toolGuides';
 
 const ptFaqSchema = {
   '@context': 'https://schema.org',
@@ -86,7 +84,6 @@ const ptWheelSchema = buildWheelPageSchemas({
         <p class="mt-3 text-sm leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa] sm:text-base">
           A maioria dos aplicativos na web usa apenas coordenadas RGB convencionais. A PigmentLab permite alternar com 1 clique para o autêntico <strong class="text-[#171717] dark:text-white">círculo cromático de Johannes Itten (RYB)</strong>, onde o <span class="text-[#c41e3a] font-semibold">Vermelho</span> opõe-se ao <span class="text-[#14b82a] font-semibold">Verde</span> — ideal para moda, consultoria de cores e arte.
         </p>
-        <JumpNav items={wheelJumpLinks.pt} ariaLabel="Navegação da página" />
       </div>
     </div>
   </section>
