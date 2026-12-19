@@ -26,46 +26,53 @@ export interface HarmonyGuideCopy {
 
 export const aboutJumpLinks: Record<SupportedLanguage, JumpLinkItem[]> = {
   de: [
-    { href: '#mission', label: 'Mission' },
+    { href: '#our-story', label: 'Unsere Geschichte' },
     { href: '#rgb-vs-kubelka-munk', label: 'RGB vs Kubelka-Munk' },
+    { href: '#our-principles', label: 'Grundsätze' },
+    { href: '#our-team', label: 'Unser Team' },
     { href: '#scientific-references', label: 'Wissenschaftliche Quellen' },
-    { href: '#explore-tools', label: 'Farbwerkzeuge' },
   ],
   en: [
-    { href: '#mission', label: 'Mission' },
+    { href: '#our-story', label: 'Our Story' },
     { href: '#rgb-vs-kubelka-munk', label: 'RGB vs Kubelka-Munk' },
-    { href: '#scientific-references', label: 'Scientific References' },
-    { href: '#explore-tools', label: 'Color Tools' },
+    { href: '#our-principles', label: 'Principles' },
+    { href: '#our-team', label: 'Our Team' },
+    { href: '#scientific-references', label: 'References' },
   ],
   fr: [
-    { href: '#mission', label: 'Mission' },
+    { href: '#our-story', label: 'Notre histoire' },
     { href: '#rgb-vs-kubelka-munk', label: 'RVB vs Kubelka-Munk' },
-    { href: '#scientific-references', label: 'Sources scientifiques' },
-    { href: '#explore-tools', label: 'Outils' },
+    { href: '#our-principles', label: 'Nos principes' },
+    { href: '#our-team', label: 'Notre équipe' },
+    { href: '#scientific-references', label: 'Sources' },
   ],
   pt: [
-    { href: '#mission', label: 'Missão' },
+    { href: '#our-story', label: 'Nossa história' },
     { href: '#rgb-vs-kubelka-munk', label: 'RGB vs Kubelka-Munk' },
-    { href: '#scientific-references', label: 'Fontes Científicas' },
-    { href: '#explore-tools', label: 'Ferramentas' },
+    { href: '#our-principles', label: 'Princípios' },
+    { href: '#our-team', label: 'Nossa equipe' },
+    { href: '#scientific-references', label: 'Fontes' },
   ],
   es: [
-    { href: '#mission', label: 'Misión' },
+    { href: '#our-story', label: 'Nuestra historia' },
     { href: '#rgb-vs-kubelka-munk', label: 'RGB vs Kubelka-Munk' },
+    { href: '#our-principles', label: 'Principios' },
+    { href: '#our-team', label: 'Nuestro equipo' },
     { href: '#scientific-references', label: 'Referencias' },
-    { href: '#explore-tools', label: 'Herramientas' },
   ],
   ru: [
-    { href: '#mission', label: 'Миссия' },
+    { href: '#our-story', label: 'Наша история' },
     { href: '#rgb-vs-kubelka-munk', label: 'RGB и Кубелка-Мунк' },
+    { href: '#our-principles', label: 'Принципы' },
+    { href: '#our-team', label: 'Наша команда' },
     { href: '#scientific-references', label: 'Источники' },
-    { href: '#explore-tools', label: 'Инструменты' },
   ],
   ja: [
-    { href: '#mission', label: 'ミッション' },
+    { href: '#our-story', label: '開発の背景' },
     { href: '#rgb-vs-kubelka-munk', label: 'RGB vs クベルカ・ムンク' },
-    { href: '#scientific-references', label: '科学的参考文献' },
-    { href: '#explore-tools', label: '色彩ツール' },
+    { href: '#our-principles', label: '私たちの原則' },
+    { href: '#our-team', label: 'チームについて' },
+    { href: '#scientific-references', label: '参考文献' },
   ],
 };
 
@@ -451,8 +458,41 @@ export interface AboutPageCopy {
   kmBody: string;
 }
 
+export interface AboutPrincipleItem {
+  title: string;
+  description: string;
+}
+
+export interface AboutPageCopy {
+  storyEyebrow: string;
+  storyHeading: string;
+  storyParagraphs: string[];
+  problemHeading: string;
+  problemSubheading: string;
+  rgbBadge: string;
+  rgbTitle: string;
+  rgbBody: string;
+  kmBadge: string;
+  kmTitle: string;
+  kmBody: string;
+  principlesEyebrow: string;
+  principlesHeading: string;
+  principles: AboutPrincipleItem[];
+  teamEyebrow: string;
+  teamHeading: string;
+  teamBody: string[];
+  teamCtaLabel: string;
+  teamEmailLabel: string;
+}
+
 export const aboutBodyContent: Record<SupportedLanguage, AboutPageCopy> = {
   de: {
+    storyEyebrow: 'Warum PigmentLab existiert',
+    storyHeading: 'Unsere Geschichte',
+    storyParagraphs: [
+      'PigmentLab entstand aus einem einfachen Ziel: ein durchdachtes, physikalisch glaubwürdiges Farbwerkzeug zu schaffen, das die Privatsphäre respektiert. Wer am Bildschirm Farben mischt, merkt schnell, dass klassische RGB-Werkzeuge aus Blau und Gelb trübes Grau machen und für echte Palettenarbeit oft Konten, Abonnements oder umständliche Editoren verlangen.',
+      'Deshalb haben wir PigmentLab so aufgebaut, dass die gesamte Berechnung direkt in Ihrem Browser läuft — kostenlos, ohne Anmeldung und basierend auf dokumentierter Kubelka-Munk-Optik, dem 12-teiligen Itten-Farbkreis und modernen W3C-Standards wie OKLCH und WCAG 2.1.',
+    ],
     problemHeading: 'Das Problem mit herkömmlichen Farbtools',
     problemSubheading: 'Warum wirken digitale Farbwähler im Vergleich zu echten Öl-, Gouache- und Acrylfarben so künstlich?',
     rgbBadge: '✕ Lineares RGB-Mitteln',
@@ -461,8 +501,42 @@ export const aboutBodyContent: Record<SupportedLanguage, AboutPageCopy> = {
     kmBadge: '✓ PigmentLab Subtraktive Physik',
     kmTitle: 'Kubelka-Munk Spektralabsorption',
     kmBody: 'Echte Farbpigmente absorbieren (verschlucken) Lichtteilchen. PigmentLab simuliert diesen Vorgang exakt: Blau und Gelb ergeben strahlendes Grün!',
+    principlesEyebrow: 'Wofür wir stehen',
+    principlesHeading: 'Unsere Grundsätze',
+    principles: [
+      {
+        title: 'Datenschutz durch Architektur',
+        description: 'Alle Farbberechnungen, Mischrezepte und Paletten bleiben lokal auf Ihrem Gerät. Keine Benutzerkonten, keine Cloud-Speicherung Ihrer Farbdaten.',
+      },
+      {
+        title: 'Physik- & theorietreu',
+        description: 'Jedes Werkzeug folgt etablierten Grundlagen: Kubelka-Munk-Absorption, Johannes Ittens RYB-Farbkreis sowie W3C OKLCH und WCAG 2.1.',
+      },
+      {
+        title: '100 % kostenlos',
+        description: 'Keine Abonnements, keine Paywalls und keine Pflichtanmeldung. Alle erzeugten Paletten und CSS-Codes gehören Ihnen für private und kommerzielle Projekte.',
+      },
+      {
+        title: 'Offen & transparent',
+        description: 'Wir benennen die wissenschaftlichen Quellen hinter den Modellen und weisen offen auf Farbraumgrenzen von Bildschirmen und Herstellerunterschiede realer Farben hin.',
+      },
+    ],
+    teamEyebrow: 'Unabhängiges Projekt',
+    teamHeading: 'Unser Team',
+    teamBody: [
+      'PigmentLab wird von einem kleinen, unabhängigen Team entwickelt, das sich für Farbwissenschaft, digitale Barrierefreiheit und datenschutzfreundliche Webwerkzeuge begeistert.',
+      'Wir nutzen den Farbmischer und den Itten-Farbkreis selbst in der täglichen Gestaltungsarbeit und entwickeln die Plattform laufend anhand von Rückmeldungen aus Kunst, Design und Webentwicklung weiter.',
+    ],
+    teamCtaLabel: 'Kontakt aufnehmen →',
+    teamEmailLabel: 'Direkt per E-Mail:',
   },
   en: {
+    storyEyebrow: 'Why PigmentLab Exists',
+    storyHeading: 'Our Story',
+    storyParagraphs: [
+      'PigmentLab started with a straightforward goal: to build a well-crafted, physics-faithful color studio that respects your privacy. Most digital color pickers average RGB light into murky grey when you try to mix paints, and many palette apps hide basic features behind accounts, tracking, or subscriptions.',
+      'We built PigmentLab to remove those barriers. Every calculation runs directly in your browser—free, without logins, and grounded in documented Kubelka-Munk pigment optics, Johannes Itten’s 12-hue Bauhaus circle, and modern W3C standards like OKLCH and WCAG 2.1.',
+    ],
     problemHeading: 'The Problem with Standard Digital Color Tools',
     problemSubheading: 'Why do digital color pickers feel so artificial compared to real oils, gouache, and acrylics?',
     rgbBadge: '✕ Standard RGB Averaging',
@@ -471,8 +545,42 @@ export const aboutBodyContent: Record<SupportedLanguage, AboutPageCopy> = {
     kmBadge: '✓ PigmentLab Subtractive Physics',
     kmTitle: 'Kubelka-Munk Spectral Absorption',
     kmBody: 'Physical pigments absorb specific wavelengths of light. PigmentLab simulates this subtractive behavior, producing luminous emerald green when blending Blue and Yellow.',
+    principlesEyebrow: 'How We Build',
+    principlesHeading: 'Our Principles',
+    principles: [
+      {
+        title: 'Privacy by Design',
+        description: 'All color calculations, saved presets, and workspace state stay locally in your browser. No accounts and no server-side storage of your palettes.',
+      },
+      {
+        title: 'Science-Faithful',
+        description: 'Every studio follows established models—Kubelka-Munk absorption optics, Johannes Itten’s classical RYB wheel, W3C OKLCH, and WCAG 2.1 contrast math.',
+      },
+      {
+        title: '100% Free',
+        description: 'No subscriptions, no paywalls, and no premium tiers. Every color formula, palette, and CSS snippet you create is yours for personal or commercial use.',
+      },
+      {
+        title: 'Open & Transparent',
+        description: 'We cite the academic papers and web standards behind our formulas and openly note the limits of digital display gamuts compared with physical paint.',
+      },
+    ],
+    teamEyebrow: 'Independent Project',
+    teamHeading: 'Our Team',
+    teamBody: [
+      'PigmentLab is built by a small, independent team passionate about color physics, accessible UI design, and privacy-respecting creative tools.',
+      'We use both the mixer and the Itten color wheel in our own design work and keep refining the tools based on feedback from artists, developers, and educators.',
+    ],
+    teamCtaLabel: 'Get in Touch →',
+    teamEmailLabel: 'Email us directly:',
   },
   fr: {
+    storyEyebrow: 'Pourquoi PigmentLab existe',
+    storyHeading: 'Notre histoire',
+    storyParagraphs: [
+      'PigmentLab est né d’un objectif simple : offrir un outil chromatique précis, fidèle à la physique des pigments et respectueux de la vie privée. La plupart des sélecteurs numériques transforment les mélanges en gris terne via la moyenne RVB, et beaucoup de plateformes imposent comptes, traceurs ou abonnements.',
+      'Nous avons conçu PigmentLab pour lever ces obstacles. Tous les calculs s’exécutent directement dans votre navigateur — gratuitement, sans inscription, sur la base de l’optique de Kubelka-Munk, du cercle à 12 teintes de Johannes Itten et des standards W3C OKLCH et WCAG 2.1.',
+    ],
     problemHeading: 'Le problème des outils couleur numériques classiques',
     problemSubheading: 'Pourquoi les sélecteurs numériques paraissent-ils artificiels face aux vraies peintures à l’huile, gouache ou acrylique ?',
     rgbBadge: '✕ Moyenne RVB linéaire',
@@ -481,8 +589,42 @@ export const aboutBodyContent: Record<SupportedLanguage, AboutPageCopy> = {
     kmBadge: '✓ Physique soustractive PigmentLab',
     kmTitle: 'Absorption spectrale de Kubelka-Munk',
     kmBody: 'Les pigments physiques absorbent certaines longueurs d’onde. PigmentLab modélise cette optique soustractive pour produire un vert émeraude éclatant à partir du Bleu et du Jaune.',
+    principlesEyebrow: 'Ce qui nous guide',
+    principlesHeading: 'Nos principes',
+    principles: [
+      {
+        title: 'Confidentialité dès la conception',
+        description: 'Tous les calculs, préréglages et palettes restent stockés localement sur votre appareil. Aucun compte requis et aucune donnée de couleur envoyée sur nos serveurs.',
+      },
+      {
+        title: 'Fidélité scientifique',
+        description: 'Chaque studio suit des modèles reconnus : optique de Kubelka-Munk, roue RYB classique de Johannes Itten, OKLCH du W3C et contraste WCAG 2.1.',
+      },
+      {
+        title: '100 % gratuit',
+        description: 'Sans abonnement, sans paywall ni niveau premium. Toutes les palettes et le code CSS générés vous appartiennent pour un usage personnel ou commercial.',
+      },
+      {
+        title: 'Ouvert et transparent',
+        description: 'Nous citons nos références académiques et normes W3C, et précisons honnêtement les limites des gamuts d’écran face aux pigments physiques.',
+      },
+    ],
+    teamEyebrow: 'Projet indépendant',
+    teamHeading: 'Notre équipe',
+    teamBody: [
+      'PigmentLab est développé par une petite équipe indépendante passionnée par la physique des couleurs, l’accessibilité numérique et les outils créatifs respectueux de la vie privée.',
+      'Nous utilisons ces outils au quotidien dans nos propres projets et améliorons continuellement la plateforme grâce aux retours d’artistes, de designers et de développeurs.',
+    ],
+    teamCtaLabel: 'Nous contacter →',
+    teamEmailLabel: 'Écrire directement :',
   },
   pt: {
+    storyEyebrow: 'Por que o PigmentLab existe',
+    storyHeading: 'Nossa história',
+    storyParagraphs: [
+      'O PigmentLab nasceu com uma visão simples: oferecer uma ferramenta de cores bem-feita, fiel à física dos pigmentos e que respeite a sua privacidade. A maioria dos seletores digitais faz a média linear RGB, deixando misturas acinzentadas, além de exigir cadastro, rastreamento ou assinaturas.',
+      'Criamos o PigmentLab para remover essas barreiras. Todos os cálculos rodam diretamente no seu navegador — de graça, sem login e baseados na óptica de Kubelka-Munk, no círculo cromático de 12 matizes de Johannes Itten e nos padrões W3C OKLCH e WCAG 2.1.',
+    ],
     problemHeading: 'O problema das ferramentas digitais tradicionais de cor',
     problemSubheading: 'Por que os seletores digitais parecem artificiais quando comparados a tintas reais de óleo, guache ou acrílica?',
     rgbBadge: '✕ Média linear RGB',
@@ -491,8 +633,42 @@ export const aboutBodyContent: Record<SupportedLanguage, AboutPageCopy> = {
     kmBadge: '✓ Física subtrativa PigmentLab',
     kmTitle: 'Absorção espectral de Kubelka-Munk',
     kmBody: 'Pigmentos físicos absorvem comprimentos de onda específicos da luz. A PigmentLab simula essa absorção subtrativa, gerando um verde esmeralda vivo ao unir Azul e Amarelo.',
+    principlesEyebrow: 'Como construímos',
+    principlesHeading: 'Nossos princípios',
+    principles: [
+      {
+        title: 'Privacidade desde a base',
+        description: 'Todos os cálculos, receitas salvas e preferências ficam apenas no armazenamento local do seu navegador. Sem contas e sem envio de paletas para servidores.',
+      },
+      {
+        title: 'Fidelidade científica',
+        description: 'Cada estúdio segue modelos consolidados: absorção Kubelka-Munk, círculo RYB clássico de Johannes Itten, espaço W3C OKLCH e contraste WCAG 2.1.',
+      },
+      {
+        title: '100% gratuito',
+        description: 'Sem assinaturas, paywalls ou planos pagos. Todas as paletas, códigos HEX e trechos CSS gerados são seus para uso pessoal ou comercial.',
+      },
+      {
+        title: 'Aberto e transparente',
+        description: 'Citamos os artigos científicos e especificações W3C que embasam o projeto e explicamos com clareza os limites das telas frente às tintas físicas.',
+      },
+    ],
+    teamEyebrow: 'Projeto independente',
+    teamHeading: 'Nossa equipe',
+    teamBody: [
+      'O PigmentLab é mantido por uma pequena equipe independente apaixonada por física das cores, acessibilidade digital e ferramentas criativas que respeitam a privacidade.',
+      'Usamos o misturador e o círculo de Itten no nosso próprio trabalho e evoluímos continuamente a plataforma a partir do feedback de artistas, designers e desenvolvedores.',
+    ],
+    teamCtaLabel: 'Entrar em contato →',
+    teamEmailLabel: 'E-mail direto:',
   },
   es: {
+    storyEyebrow: 'Por qué existe PigmentLab',
+    storyHeading: 'Nuestra historia',
+    storyParagraphs: [
+      'PigmentLab nació con una idea clara: crear una herramienta de color bien diseñada, fiel a la física de los pigmentos y respetuosa con tu privacidad. La mayoría de los editores digitales promedian luz RGB generando tonos grisáceos, y muchas aplicaciones exigen registro, rastreo o suscripciones.',
+      'Creamos PigmentLab para eliminar esas barreras. Todos los cálculos se ejecutan directamente en tu navegador: gratis, sin cuentas y basados en la óptica de Kubelka-Munk, el círculo de 12 tonos de Johannes Itten y estándares W3C como OKLCH y WCAG 2.1.',
+    ],
     problemHeading: 'El problema de las herramientas digitales de color convencionales',
     problemSubheading: '¿Por qué los selectores digitales resultan artificiales frente a los óleos, acrílicos y acuarelas reales?',
     rgbBadge: '✕ Promedio lineal RGB',
@@ -501,8 +677,42 @@ export const aboutBodyContent: Record<SupportedLanguage, AboutPageCopy> = {
     kmBadge: '✓ Física sustractiva PigmentLab',
     kmTitle: 'Absorción espectral de Kubelka-Munk',
     kmBody: 'Los pigmentos físicos absorben longitudes de onda concretas. PigmentLab simula este comportamiento sustractivo para generar un verde esmeralda vibrante al mezclar Azul y Amarillo.',
+    principlesEyebrow: 'Cómo trabajamos',
+    principlesHeading: 'Nuestros principios',
+    principles: [
+      {
+        title: 'Privacidad por diseño',
+        description: 'Todos los cálculos, ajustes guardados y paletas permanecen localmente en tu navegador. Sin cuentas y sin almacenar tus mezclas en servidores externos.',
+      },
+      {
+        title: 'Rigor científico',
+        description: 'Cada estudio sigue modelos establecidos: absorción Kubelka-Munk, rueda RYB clásica de Johannes Itten, W3C OKLCH y verificación WCAG 2.1.',
+      },
+      {
+        title: '100 % gratuito',
+        description: 'Sin suscripciones, muros de pago ni planes premium. Todas las combinaciones y el código CSS que creas te pertenecen para uso personal o comercial.',
+      },
+      {
+        title: 'Abierto y transparente',
+        description: 'Citamos las fuentes académicas y normas W3C detrás de nuestras fórmulas, e indicamos con honestidad los límites de las pantallas frente a la pintura física.',
+      },
+    ],
+    teamEyebrow: 'Proyecto independiente',
+    teamHeading: 'Nuestro equipo',
+    teamBody: [
+      'PigmentLab está desarrollado por un pequeño equipo independiente apasionado por la física del color, el diseño accesible y las herramientas creativas que respetan la privacidad.',
+      'Utilizamos el mezclador y la rueda de Itten en nuestro propio trabajo diario y mejoramos constantemente la plataforma gracias a los comentarios de artistas, diseñadores y desarrolladores.',
+    ],
+    teamCtaLabel: 'Contactar →',
+    teamEmailLabel: 'Correo directo:',
   },
   ru: {
+    storyEyebrow: 'Зачем создан PigmentLab',
+    storyHeading: 'Наша история',
+    storyParagraphs: [
+      'PigmentLab появился из простой идеи: сделать продуманный инструмент работы с цветом, верный физике пигментов и бережный к приватности. Большинство цифровых редакторов усредняют свет RGB, превращая смеси в серый оттенок, и часто требуют аккаунты, трекеры или платные подписки.',
+      'Мы создали PigmentLab, чтобы убрать эти барьеры. Все расчёты выполняются прямо в вашем браузере — бесплатно, без регистрации и на основе документированной оптики Кубелки-Мунка, 12-частного круга Иттена и стандартов W3C OKLCH и WCAG 2.1.',
+    ],
     problemHeading: 'В чем проблема обычных цифровых инструментов цвета',
     problemSubheading: 'Почему экранные палитры ведут себя неестественно по сравнению с настоящими масляными, гуашевыми и акриловыми красками?',
     rgbBadge: '✕ Линейное усреднение RGB',
@@ -511,8 +721,42 @@ export const aboutBodyContent: Record<SupportedLanguage, AboutPageCopy> = {
     kmBadge: '✓ Субтрактивная физика PigmentLab',
     kmTitle: 'Спектральное поглощение Кубелки-Мунка',
     kmBody: 'Реальные пигменты поглощают определенные длины волн света. PigmentLab точно моделирует этот процесс, позволяя получить чистый изумрудно-зеленый из Синего и Желтого.',
+    principlesEyebrow: 'Наши ориентиры',
+    principlesHeading: 'Наши принципы',
+    principles: [
+      {
+        title: 'Приватность по умолчанию',
+        description: 'Все вычисления, сохранённые рецепты и палитры остаются локально в вашем браузере. Никаких аккаунтов и хранения ваших цветовых данных на сервере.',
+      },
+      {
+        title: 'Научная достоверность',
+        description: 'Каждый инструмент опирается на проверенные модели: оптику Кубелки-Мунка, классический круг RYB Иоганнеса Иттена, W3C OKLCH и стандарты контраста WCAG 2.1.',
+      },
+      {
+        title: '100 % бесплатно',
+        description: 'Без подписок, пейволлов и премиум-тарифов. Все созданные палитры и CSS-код полностью принадлежат вам для личных и коммерческих проектов.',
+      },
+      {
+        title: 'Открытость и прозрачность',
+        description: 'Мы указываем научные публикации и спецификации W3C, лежащие в основе расчётов, и честно говорим об ограничениях экранного цветового охвата.',
+      },
+    ],
+    teamEyebrow: 'Независимый проект',
+    teamHeading: 'Наша команда',
+    teamBody: [
+      'PigmentLab создаётся небольшой независимой командой, увлечённой физикой цвета, доступностью интерфейсов и приватными веб-инструментами для творческих задач.',
+      'Мы сами ежедневно используем симулятор смешивания и круг Иттена в работе и регулярно улучшаем платформу по отзывам художников, дизайнеров и разработчиков.',
+    ],
+    teamCtaLabel: 'Связаться с нами →',
+    teamEmailLabel: 'Написать напрямую:',
   },
   ja: {
+    storyEyebrow: 'PigmentLabが生まれた理由',
+    storyHeading: '私たちのストーリー',
+    storyParagraphs: [
+      'PigmentLabは、「プライバシーを尊重しながら、本物の絵の具に近い感覚で色を扱えるツールを作りたい」というシンプルな思いから生まれました。従来のデジタルツールの多くはRGBの光を単純平均するため混色が濁りやすく、保存や高度な機能にはアカウント登録やサブスクリプションが求められることも少なくありません。',
+      '私たちはこうした障壁をなくすため、すべての計算をお使いのブラウザ内で完結させました。登録不要・完全無料で、クベルカ・ムンク理論、ヨハネス・イッテンの12色相環、そしてOKLCHやWCAG 2.1といったW3C標準規格に基づいています。',
+    ],
     problemHeading: '従来のデジタル色彩ツールが抱える課題',
     problemSubheading: 'なぜ一般的な画面のカラーピッカーは、本物の油絵具やアクリル絵の具と違って不自然に見えるのか？',
     rgbBadge: '✕ 単純なRGB線形平均',
@@ -521,6 +765,34 @@ export const aboutBodyContent: Record<SupportedLanguage, AboutPageCopy> = {
     kmBadge: '✓ PigmentLabの減法混色物理',
     kmTitle: 'クベルカ・ムンク分光吸収モデル',
     kmBody: '本物の絵の具の顔料は特定の光の波長を吸収（カット）します。PigmentLabはこの減法混色プロセスを正確に再現するため、青と黄色を混ぜると本物の絵の具と同じ鮮やかなエメラルドグリーンが生まれます。',
+    principlesEyebrow: '私たちが大切にしていること',
+    principlesHeading: '4つの原則',
+    principles: [
+      {
+        title: 'プライバシー重視の設計',
+        description: '色彩計算、保存したプリセット、作業状態はすべてブラウザ内にローカル保存されます。アカウント登録やサーバーへの配色データ送信はありません。',
+      },
+      {
+        title: '科学・理論への忠実さ',
+        description: 'クベルカ・ムンク分光吸収モデル、ヨハネス・イッテンの古典的RYB色相環、W3C OKLCH、WCAG 2.1コントラスト基準に準拠して設計しています。',
+      },
+      {
+        title: '完全無料',
+        description: 'サブスクリプションや課金プランはありません。生成されたカラーパレットやCSSコードは、個人・商用を問わず自由にお使いいただけます。',
+      },
+      {
+        title: '透明性と誠実さ',
+        description: '計算モデルの根拠となる学術文献やW3C仕様を明記するとともに、ディスプレイ色域と実物顔料の差異についても正直にお伝えしています。',
+      },
+    ],
+    teamEyebrow: '独立系プロジェクト',
+    teamHeading: '運営チームについて',
+    teamBody: [
+      'PigmentLabは、色彩物理、アクセシビリティ設計、プライバシーを尊重したクリエイティブツールに関心を持つ小さな独立系チームによって開発・運営されています。',
+      '私たち自身も日々の制作や開発で混色スタジオとイッテン色相環を活用しながら、アーティスト・デザイナー・開発者の皆さまからのフィードバックをもとに継続的な改善を行っています。',
+    ],
+    teamCtaLabel: 'お問い合わせ →',
+    teamEmailLabel: '直接メール：',
   },
 };
 

@@ -25,6 +25,7 @@ interface Props {
   ogType?: string;
   schema?: Record<string, any> | Array<Record<string, any>>;
   noindex?: boolean;
+  showAds?: boolean;
 }
 
 const {
@@ -38,6 +39,7 @@ const {
   ogType = "website",
   schema,
   noindex = false,
+  showAds = !noindex,
 } = Astro.props;
 
 const detectedLang = getLangFromUrl(Astro.url);
@@ -211,7 +213,7 @@ const schemaList =
 
     <!-- Google AdSense -->
     {
-      !noindex && (
+      showAds && (
         <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8553011422537383"

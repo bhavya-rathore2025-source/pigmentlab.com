@@ -47,7 +47,7 @@ const isContactActive = currentPath === translatePath('/contact') || currentPath
             <a href={translatePath('/color-wheel')} class="text-[#4d4d4d] hover:text-[#171717] dark:text-[#d4d4d4] dark:hover:text-white font-medium transition-colors">{t('footer.wheelLink')}</a> <span class="rounded bg-[#f2f2f2] px-1.5 py-0.5 text-[10px] text-[#4d4d4d] dark:bg-[#1a1a1a] dark:text-[#a1a1a1]">{t('nav.wheelBadge')}</span>
           </li>
           <li>
-            <a href={translatePath('/')} class="text-[#4d4d4d] hover:text-[#171717] dark:text-[#d4d4d4] dark:hover:text-white font-medium transition-colors">{t('footer.overviewLink')}</a> <span class="rounded bg-[#f2f2f2] px-1.5 py-0.5 text-[10px] text-[#4d4d4d] dark:bg-[#1a1a1a] dark:text-[#a1a1a1]">Specs</span>
+            <a href={translatePath('/')} class="text-[#4d4d4d] hover:text-[#171717] dark:text-[#d4d4d4] dark:hover:text-white font-medium transition-colors">{t('footer.overviewLink')}</a> <span class="rounded bg-[#f2f2f2] px-1.5 py-0.5 text-[10px] text-[#4d4d4d] dark:bg-[#1a1a1a] dark:text-[#a1a1aa]">{t('footer.overviewBadge')}</span>
           </li>
         </ul>
       </div>
@@ -56,10 +56,10 @@ const isContactActive = currentPath === translatePath('/contact') || currentPath
       <div class="space-y-2">
         <h3 class="font-mono text-xs font-semibold tracking-wider text-[#171717] uppercase dark:text-[#ededed]">{t('footer.colorScience')}</h3>
         <ul class="space-y-1.5 text-xs text-[#8f8f8f] dark:text-[#a1a1a1]">
-          <li><span class="text-[#4d4d4d] dark:text-[#d4d4d4]">Kubelka-Munk (K/S):</span> Subtractive paint mixing</li>
-          <li><span class="text-[#4d4d4d] dark:text-[#d4d4d4]">Itten 12-Hue RYB:</span> Traditional artist wheel</li>
-          <li><span class="text-[#4d4d4d] dark:text-[#d4d4d4]">OKLCH &amp; OKLab:</span> CSS Color Module 4</li>
-          <li><span class="text-[#4d4d4d] dark:text-[#d4d4d4]">WCAG 2.1:</span> AA / AAA contrast validation</li>
+          <li><span class="text-[#4d4d4d] dark:text-[#d4d4d4]">Kubelka-Munk (K/S):</span> {t('footer.scienceKm')}</li>
+          <li><span class="text-[#4d4d4d] dark:text-[#d4d4d4]">Itten 12-Hue RYB:</span> {t('footer.scienceItten')}</li>
+          <li><span class="text-[#4d4d4d] dark:text-[#d4d4d4]">OKLCH &amp; OKLab:</span> {t('footer.scienceOklch')}</li>
+          <li><span class="text-[#4d4d4d] dark:text-[#d4d4d4]">WCAG 2.1:</span> {t('footer.scienceWcag')}</li>
         </ul>
       </div>
 
@@ -70,32 +70,32 @@ const isContactActive = currentPath === translatePath('/contact') || currentPath
           <li>
             {isAboutActive ? (
               <span class="font-medium text-[#171717] dark:text-white cursor-default" aria-current="page">
-                {t('nav.about')} <span class="rounded bg-[#171717] px-1.5 py-0.5 text-[10px] text-white dark:bg-white dark:text-[#171717]">Story &amp; Science</span>
+                {t('nav.about')} <span class="rounded bg-[#171717] px-1.5 py-0.5 text-[10px] text-white dark:bg-white dark:text-[#171717]">{t('footer.aboutBadge')}</span>
               </span>
             ) : (
               <a href={translatePath('/about')} class="transition-colors hover:text-[#171717] dark:hover:text-white">
-                {t('nav.about')} <span class="rounded bg-[#f2f2f2] px-1.5 py-0.5 text-[10px] text-[#4d4d4d] dark:bg-[#1a1a1a] dark:text-[#a1a1a1]">Story &amp; Science</span>
+                {t('nav.about')} <span class="rounded bg-[#f2f2f2] px-1.5 py-0.5 text-[10px] text-[#4d4d4d] dark:bg-[#1a1a1a] dark:text-[#a1a1aa]">{t('footer.aboutBadge')}</span>
               </a>
             )}
           </li>
           <li>
             {isContactActive ? (
               <span class="font-medium text-[#171717] dark:text-white cursor-default" aria-current="page">
-                {t('nav.contact')} <span class="rounded bg-[#171717] px-1.5 py-0.5 text-[10px] text-white dark:bg-white dark:text-[#171717]">Support &amp; Feedback</span>
+                {t('nav.contact')} <span class="rounded bg-[#171717] px-1.5 py-0.5 text-[10px] text-white dark:bg-white dark:text-[#171717]">{t('footer.contactBadge')}</span>
               </span>
             ) : (
               <a href={translatePath('/contact')} class="transition-colors hover:text-[#171717] dark:hover:text-white">
-                {t('nav.contact')} <span class="rounded bg-[#f2f2f2] px-1.5 py-0.5 text-[10px] text-[#4d4d4d] dark:bg-[#1a1a1a] dark:text-[#a1a1a1]">Support &amp; Feedback</span>
+                {t('nav.contact')} <span class="rounded bg-[#f2f2f2] px-1.5 py-0.5 text-[10px] text-[#4d4d4d] dark:bg-[#1a1a1a] dark:text-[#a1a1aa]">{t('footer.contactBadge')}</span>
               </a>
             )}
           </li>
           <li>
-            <a href={translatePath('/privacy')} class="transition-colors hover:text-[#171717] dark:hover:text-white" rel="nofollow">
+            <a href={translatePath('/privacy')} class="transition-colors hover:text-[#171717] dark:hover:text-white">
               {t('nav.privacy')}
             </a>
           </li>
           <li>
-            <a href={translatePath('/terms')} class="transition-colors hover:text-[#171717] dark:hover:text-white" rel="nofollow">
+            <a href={translatePath('/terms')} class="transition-colors hover:text-[#171717] dark:hover:text-white">
               {t('nav.terms')}
             </a>
           </li>
@@ -107,12 +107,10 @@ const isContactActive = currentPath === translatePath('/contact') || currentPath
     <div class="mt-8 flex flex-col items-center justify-between border-t border-[#ebebeb] pt-6 text-[11px] text-[#8f8f8f] sm:flex-row dark:border-[#262626] dark:text-[#737373]">
       <div class="flex items-center gap-2">
         <span class="text-[11px] text-[#8f8f8f] dark:text-[#737373]">
-          Subtractive Pigment Optics &amp; Bauhaus Harmonies
+          {t('footer.bottomTagline')}
         </span>
       </div>
       <div class="mt-3 flex items-center gap-3 sm:mt-0">
-        <span class="text-[10px]">Built with Astro &amp; Tailwind v4</span>
-        <span>·</span>
         <span class="font-mono text-[#171717] dark:text-[#ededed]">pigmentlaboratory.com</span>
       </div>
     </div>

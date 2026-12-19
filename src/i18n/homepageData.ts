@@ -40,11 +40,13 @@ export interface HomepageData {
       badge: string;
       title: string;
       body: string;
+      footerNote: string;
     };
     kmCard: {
       badge: string;
       title: string;
       body: string;
+      footerNote: string;
     };
   };
   features: {
@@ -90,11 +92,13 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
         badge: 'Additive Bildschirmmischung (RGB)',
         title: 'Lineare Mittelung führt zu trübem Graubraun',
         body: 'Monitore erzeugen Farbreize durch leuchtende Subpixel (Rot, Grün, Blau). Beim herkömmlichen digitalen Mischen von Blau (#0000FF) und Gelb (#FFFF00) berechnet die Standard-Software den linearen Mittelwert (128, 128, 128) — ein schmutziges, ausgewaschenes Grau. Da Bildschirme Licht aussenden statt absorbieren, scheitert digitale Farbmischung an den Naturgesetzen realer Malerei.',
+        footerNote: 'Blau + Gelb = Graubraun (sRGB-Mittelwert)',
       },
       kmCard: {
         badge: 'Subtraktive Pigmentphysik (PigmentLab)',
         title: 'Selektive Wellenlängen-Absorption liefert reines Grün',
         body: 'Nach der physikalischen Kubelka-Munk-Theorie besitzt jedes Farbpigment spezifische Absorptions- und Streukoeffizienten. Blaues Pigment filtert rote und gelbe Wellenlängen heraus; gelbes Pigment absorbiert blaues und violettes Licht. Als einzige Schnittmenge bleibt reines, leuchtendes Grün reflektiert — exakt wie bei echten Öl-, Acryl- und Aquarellfarben auf Leinwand.',
+        footerNote: 'Blau + Gelb = Smaragdgrün (Spektrale Absorption)',
       },
     },
     features: {
@@ -180,11 +184,13 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
         badge: 'Digital Linear RGB Averaging',
         title: 'Linear Averaging Degrades into Muddy Grey-Brown',
         body: 'Computer screens render colors through tiny glowing subpixels (Red, Green, Blue). When standard design software mixes blue (#0000FF) and yellow (#FFFF00), it simply calculates their mathematical midpoint: (128, 128, 128)—a washed-out, lifeless grey. Because screens project light rather than absorbing it, digital averaging fundamentally fails to replicate natural pigment interactions.',
+        footerNote: 'Blue + Yellow = Brown-Grey (sRGB Average)',
       },
       kmCard: {
         badge: 'Subtractive Paint Optics (PigmentLab)',
         title: 'Selective Wavelength Filtering Yields Radiant Emerald Green',
         body: 'According to physical Kubelka-Munk theory, paint particles possess distinct absorption (K) and scattering (S) properties across visible wavelengths. Blue pigment absorbs red and yellow bands; yellow pigment absorbs blue and violet bands. The sole remaining reflected light is brilliant emerald green—exactly replicating natural oil and acrylic paints on canvas.',
+        footerNote: 'Blue + Yellow = Emerald Green (Spectral Absorption)',
       },
     },
     features: {
@@ -270,11 +276,13 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
         badge: 'Mélange Linéaire RVB',
         title: 'La moyenne linéaire produit un gris terne',
         body: 'Les écrans combinent des sous-pixels lumineux (Rouge, Vert, Bleu). En mélangeant le bleu et le jaune en sRVB classique, les logiciels moyennent simplement les valeurs en un gris délavé. L\'addition de lumière ne peut reproduire la matière des peintures réelles.',
+        footerNote: 'Bleu + Jaune = Gris-brun (Moyenne sRVB)',
       },
       kmCard: {
         badge: 'Physique des Pigments (PigmentLab)',
         title: 'Le filtrage des longueurs d\'onde révèle un vert éclatant',
         body: 'Selon la théorie de Kubelka-Munk, les pigments absorbent et diffusent des longueurs d\'onde précises. Le pigment bleu absorbe les ondes rouges et jaunes ; le pigment jaune absorbe le bleu et le violet. Seul le vert pur est réfléchi, comme sur une toile d\'artiste.',
+        footerNote: 'Bleu + Jaune = Vert émeraude (Absorption spectrale)',
       },
     },
     features: {
@@ -360,11 +368,13 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
         badge: 'Mistura Linear Digital RGB',
         title: 'Média linear resulta em tons acinzentados',
         body: 'Monitores emitem luz através de subpixels (Vermelho, Verde, Azul). Ao misturar azul e amarelo no sRGB comum, o computador apenas calcula a média aritmética para um cinza opaco. A adição de luz não consegue replicar a física das tintas reais.',
+        footerNote: 'Azul + Amarelo = Cinza-acastanhado (Média sRGB)',
       },
       kmCard: {
         badge: 'Física de Pigmentos (PigmentLab)',
         title: 'A filtragem de comprimento de onda gera verde esmeralda puro',
         body: 'Pela teoria de Kubelka-Munk, as partículas de tinta possuem coeficientes próprios de absorção e dispersão. O azul absorve comprimentos vermelhos e amarelos; o amarelo absorve azuis e violetas. Apenas o verde puro é refletido na superfície da tela.',
+        footerNote: 'Azul + Amarelo = Verde esmeralda (Absorção espectral)',
       },
     },
     features: {
@@ -450,11 +460,13 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
         badge: 'Mezcla Lineal Digital RGB',
         title: 'El promedio lineal degrada en un gris apagado',
         body: 'Las pantallas emiten luz mediante subpíxeles (Rojo, Verde, Azul). Al mezclar azul y amarillo en sRGB clásico, el software simplemente calcula la media matemática en un gris descolorido. La suma de luz no puede replicar las propiedades físicas de la pintura.',
+        footerNote: 'Azul + Amarillo = Gris parduzco (Promedio sRGB)',
       },
       kmCard: {
         badge: 'Física de Pigmentos (PigmentLab)',
         title: 'El filtrado de longitudes de onda produce verde esmeralda puro',
         body: 'Según la teoría de Kubelka-Munk, cada pigmento posee coeficientes únicos de absorción y dispersión. El azul absorbe ondas rojas y amarillas; el amarillo absorbe azules y violetas. La única luz reflejada es verde puro, igual que en el óleo y acrílico sobre lienzo.',
+        footerNote: 'Azul + Amarillo = Verde esmeralda (Absorción espectral)',
       },
     },
     features: {
@@ -540,11 +552,13 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
         badge: 'Цифровое аддитивное RGB',
         title: 'Линейное усреднение приводит к тусклому серому цвету',
         body: 'Мониторы излучают свет с помощью субпикселей (Красный, Зеленый, Синий). При обычном цифровом смешивании синего и желтого в sRGB компьютер просто вычисляет среднее арифметическое в ненасыщенный серый тон. Экранное сложение лучей не способно воссоздать физику красок.',
+        footerNote: 'Синий + Жёлтый = Серо-коричневый (среднее sRGB)',
       },
       kmCard: {
         badge: 'Физика пигментов (PigmentLab)',
         title: 'Спектральная фильтрация дает сияющий чистый зеленый',
         body: 'Согласно теории Кубелки-Мунка, частицы краски обладают индивидуальными коэффициентами поглощения и рассеяния. Синий пигмент поглощает красные и желтые волны; желтый поглощает синие и фиолетовые. Единственный отраженный свет — чистый изумрудный зеленый, как на холсте.',
+        footerNote: 'Синий + Жёлтый = Изумрудно-зелёный (спектральное поглощение)',
       },
     },
     features: {
@@ -630,11 +644,13 @@ export const homepageData: Record<SupportedLanguage, HomepageData> = {
         badge: '加法混色・画面表示（RGB）',
         title: 'RGBの単純平均は濁った暗褐色や灰色になる',
         body: 'モニターはRGB発光素子で色を表現します。青（#0000FF）と黄（#FFFF00）をデジタル上で平均計算すると、数学的平均は（128, 128, 128）の濁った灰色になります。画面は光を「発光」させるため、光を「吸収」して発色する絵の具の自然な発色を再現できません。',
+        footerNote: '青 ＋ 黄 ＝ 茶灰色（sRGB単純平均）',
       },
       kmCard: {
         badge: '減法混色・物理顔料（PigmentLab）',
         title: '波長吸収（クベルカ・ムンク）が鮮やかな緑を生み出す',
         body: '物理的なクベルカ・ムンク理論に基づき、各顔料固有の光吸収・散乱係数を計算します。青の顔料は赤と黄の波長を吸収し、黄の顔料は青と紫の波長を吸収するため、反射される共通波長である「純粋で鮮やかな緑」が現れます。油絵具やアクリル絵の具と同様の美しい発色です。',
+        footerNote: '青 ＋ 黄 ＝ エメラルドグリーン（分光吸収）',
       },
     },
     features: {

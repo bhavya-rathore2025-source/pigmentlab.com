@@ -16,11 +16,12 @@ const termsSchema = {
 ---
 
 <Layout
-  title="利用規約 — PigmentLab"
-  description="PigmentLab利用規約：作成したパレットやCSSコードの商用利用権、無料利用条件、知的財産権に関するガイドライン。"
+  title="利用規約・商用利用ライセンス — PigmentLab"
+  description="PigmentLab利用規約：作成したカラーパレットやCSSコードの商用利用権、無料利用条件、広告配信ポリシー、知的財産権、免責事項に関する詳細ガイドライン。"
   currentPath="/ja/terms"
   lang="ja"
   schema={termsSchema}
+  showAds={false}
 >
   <!-- Header -->
   <section class="border-b border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#0a0a0a] py-14 sm:py-20">
@@ -31,7 +32,7 @@ const termsSchema = {
       </div>
 
       <h1 class="mt-4 text-3xl font-bold tracking-tight text-[#171717] dark:text-white sm:text-5xl">
-        利用規約 (Terms & Conditions)
+        利用規約
       </h1>
 
       <p class="mt-3 text-xs sm:text-sm text-[#8f8f8f] dark:text-[#737373] font-mono">
@@ -39,7 +40,7 @@ const termsSchema = {
       </p>
 
       <p class="mt-5 text-base sm:text-lg leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa]">
-        <strong class="text-[#171717] dark:text-white font-medium">PigmentLab</strong>（<a href="https://pigmentlaboratory.com" class="underline hover:text-[#0070f3]">pigmentlaboratory.com</a>）へようこそ。当サイトのツール、色彩計算エンジンをご利用いただくにあたり、以下の利用規約にご同意いただいたものとみなします。
+        <strong class="text-[#171717] dark:text-white font-medium">PigmentLab</strong>（<a href="https://pigmentlaboratory.com" class="underline hover:text-[#0070f3]">pigmentlaboratory.com</a>）へようこそ。当サイトのツールおよび色彩計算エンジンをご利用いただくにあたり、以下の利用規約にご同意いただいたものとみなします。
       </p>
     </div>
   </section>
@@ -92,47 +93,140 @@ const termsSchema = {
       <!-- Section 1 -->
       <div>
         <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
-          1. サービスの利用許諾
+          1. 利用規約への同意
         </h2>
         <p class="mt-4">
-          PigmentLabは、すべてのユーザーに対して、当サイトのWebツールおよび色彩シミュレーターを個人的、教育的、または商用目的で利用するための、非独占的、譲渡不可の無償ライセンスを付与します。
-        </p>
-        <p class="mt-3">
-          なお、本サービスを無料で提供し続けるため、各ページにGoogle AdSenseによる広告が表示される場合があります。広告用Cookie、制限付き広告（Limited Ads）、および地域ごとの同意管理（CMP）の取り扱いは<a href="/ja/privacy" class="text-[#0070f3] underline">プライバシーポリシー</a>に準拠します。
+          PigmentLabを閲覧・利用することにより、本規約に同意する法的年齢に達しているか、親権者または保護者の同意を得ていることを確認するものとします。本規約のいずれかの条項に同意いただけない場合は、直ちに当サイトのご利用を中止してください。
         </p>
       </div>
 
       <!-- Section 2 -->
       <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
         <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
-          2. 知的財産権および生成物の帰属
+          2. 提供するサービスの内容
         </h2>
         <p class="mt-4">
-          当サイトのUIデザイン、独自の色彩物理アルゴリズム、ソースコードの著作権はPigmentLabに帰属します。
+          PigmentLabは、以下のオンライン色彩科学ツールを無料で提供しています。
         </p>
-        <p class="mt-3">
-          一方で、<strong>ユーザーが当サイトのツールを通じて作成した混色比率、カラーパレット、エクスポートされたCSSコード、SVGアセットに対する権利は、完全にユーザー自身に帰属します</strong>。PigmentLabがユーザーの作成物に対して権利を主張することはありません。
+        <ul class="mt-3 list-disc pl-6 space-y-2 text-sm">
+          <li><strong>減法混色シミュレーター：</strong> クベルカ・ムンク理論に基づく顔料の吸収・散乱シミュレーション。</li>
+          <li><strong>バウハウス12色相環：</strong> ヨハネス・イッテンのRYB理論による配色調和および9段階トーン生成。</li>
+          <li><strong>アクセシビリティ検証：</strong> WCAG 2.1コントラスト比計算および色覚多様性（CVD）シミュレーション。</li>
+          <li><strong>CSS・デザイントークン出力：</strong> <code class="font-mono text-xs">color-mix()</code>、OKLCH、OKLab、HEX、RGBのリアルタイム生成。</li>
+        </ul>
+        <p class="mt-3 text-sm">
+          当サイトは品質維持のため、事前の通知なくサービス内容を改善・変更または一時停止する権利を留保します。
+        </p>
+        <p class="mt-3 text-sm">
+          本サービスを無料で提供し続けるため、ツールページ等にGoogle AdSenseによる広告が表示される場合があります。広告用Cookie、制限付き広告（Limited Ads）、および地域ごとの同意管理（CMP）の取り扱いは<a href="/ja/privacy" class="text-[#0070f3] underline">プライバシーポリシー</a>に準拠します。
         </p>
       </div>
 
       <!-- Section 3 -->
       <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
         <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
-          3. 免責事項
+          3. 生成された色データの権利と商用利用
         </h2>
         <p class="mt-4">
-          当サイトの色彩シミュレーション（クベルカ・ムンク理論計算等）は科学的知見に基づき精密に設計されていますが、ユーザーの閲覧環境（ディスプレイの色温度、キャリブレーション、照明条件）や実物塗料の顔料ロット差により、画面表示と実際の物理塗料との間に差異が生じる場合があります。工業生産や商用印刷に用いる場合は、必ず本生産前に実物試し塗りを行ってください。
+          色彩はすべての人に開かれた共通資産です。<strong>PigmentLabは、ユーザーが当サイトで作成した色値、カラーパレット、調色比率、CSSコードに対して一切の所有権を主張しません。</strong>
         </p>
+        <p class="mt-3">
+          ユーザーは生成したカラーコンビネーションやCSSコードを、以下の用途を含め世界的・永続的・無償で利用、公開、配布および商用活用することができます。
+        </p>
+        <ul class="mt-3 list-disc pl-6 space-y-2 text-sm">
+          <li>商用Web・モバイルソフトウェア、UIキット、デザインシステム、アプリケーション。</li>
+          <li>絵画、工芸、テキスタイル、インテリアデザイン、工業製品などの物理的制作物。</li>
+          <li>マーケティング資料、ブランディング、ロゴデザイン、印刷メディア。</li>
+          <li>オープンソースソフトウェアライブラリおよび教育用カリキュラム教材。</li>
+        </ul>
       </div>
 
       <!-- Section 4 -->
       <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
         <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
-          4. 規約の変更
+          4. PigmentLabの知的財産権
         </h2>
         <p class="mt-4">
-          当サイトは、必要に応じて本利用規約を随時改定できるものとします。最新の改定日は本ページ上部に明記されます。
+          生成された色データはご自身のものですが、PigmentLabのWebサイト自体、UIデザイン、ブランドアイデンティティ、ロゴ、独自の計算アルゴリズムおよびオリジナル解説文書の著作権はPigmentLabに帰属し、国際著作権法により保護されています。書面による事前の許可なく、競合複製を目的としたリバースエンジニアリング、逆コンパイル、フレーム埋め込み等を行うことは禁止されます。
         </p>
+      </div>
+
+      <!-- Section 5 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          5. 色の再現精度に関する科学的免責
+        </h2>
+        <p class="mt-4">
+          当サイトは高い物理的・光学的リアリズムを追求していますが、デジタル表示と実物顔料には以下の本質的な制約が存在します。
+        </p>
+        <ul class="mt-3 list-disc pl-6 space-y-2 text-sm">
+          <li><strong>ディスプレイの色域：</strong> 一般的なモニターはsRGBやDisplay P3などのRGB色域で動作するため、実物顔料の分光反射率の一部は画面上で完全には再現できません。</li>
+          <li><strong>メーカー・ロット差：</strong> 実際の絵の具（カドミウムイエローやコバルトブルー等）は、バインダーの純度や粒子の細かさによりメーカー（Winsor &amp; Newton、Golden、Gamblin等）ごとに発色が異なります。</li>
+          <li><strong>工業用途：</strong> 自動車塗装、プラスチック成形、繊維染色などの厳密な工業用途では、必ず制御された光源下で分光測色計を用いた実物検証を行ってください。</li>
+        </ul>
+      </div>
+
+      <!-- Section 6 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          6. 禁止事項
+        </h2>
+        <p class="mt-4">
+          PigmentLabのご利用にあたり、以下の行為を禁止します。
+        </p>
+        <ul class="mt-3 list-disc pl-6 space-y-2 text-sm">
+          <li>DDoS攻撃などによりホスティング環境を妨害、過負荷状態にする行為。</li>
+          <li>他のユーザーの快適な利用を損なう自動スクレイピングやボットの過度なアクセス。</li>
+          <li>PigmentLabを詐称したり、公式な推薦・提携があると誤認させる行為。</li>
+        </ul>
+      </div>
+
+      <!-- Section 7 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          7. 保証の否認
+        </h2>
+        <p class="mt-4">
+          PigmentLabは<strong>「現状有姿」</strong>および<strong>「提供可能な状態」</strong>で提供され、明示・黙示を問わず一切の保証を行いません。法律で認められる最大限の範囲において、商品性、特定目的への適合性、正確性、および無中断の提供に関する保証を否認します。
+        </p>
+      </div>
+
+      <!-- Section 8 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          8. 責任の制限
+        </h2>
+        <p class="mt-4">
+          当サイトおよびその運営者・協力者は、本サービスの利用または利用不能から生じた直接的、間接的、付随的、特別または結果的損害（逸失利益、実物染色・印刷時の色誤差、業務中断を含む）について一切の責任を負いません。
+        </p>
+      </div>
+
+      <!-- Section 9 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          9. 準拠法および規約の変更
+        </h2>
+        <p class="mt-4">
+          本規約は適用される一般商法の原則に従って解釈されます。また、当サイトは必要に応じて本規約を随時改定できるものとし、改定後は本ページ上部の改定日を更新して公開します。
+        </p>
+      </div>
+
+      <!-- Section 10 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          10. お問い合わせ先
+        </h2>
+        <p class="mt-4">
+          本利用規約に関するご質問やご意見は、以下の連絡先までお気軽にお問い合わせください。
+        </p>
+        <div class="mt-4 rounded-xl border border-[#ebebeb] dark:border-[#262626] bg-[#fafafa] dark:bg-[#141414] p-5">
+          <p class="font-mono text-sm text-[#171717] dark:text-white">
+            <strong>メール:</strong> <a href="mailto:legal@pigmentlaboratory.com" class="text-[#0070f3] hover:underline">legal@pigmentlaboratory.com</a>
+          </p>
+          <p class="mt-2 text-xs text-[#8f8f8f] dark:text-[#737373]">
+            または<a href="/ja/contact" class="text-[#171717] dark:text-white underline">お問い合わせページ</a>より直接ご連絡いただけます。
+          </p>
+        </div>
       </div>
 
     </div>

@@ -16,24 +16,219 @@ const termsSchema = {
 ---
 
 <Layout
-  title="Termos e Condições — PigmentLab"
-  description="Termos e Condições de Uso da PigmentLab. Gratuito para uso pessoal e comercial sem restrições sobre suas criações."
+  title="Termos e Condições de Uso da Plataforma — PigmentLab"
+  description="Leia os termos e condições do PigmentLab: ferramenta gratuita para uso pessoal e comercial com propriedade total sobre suas paletas e códigos CSS."
   currentPath="/pt/terms"
   lang="pt"
   schema={termsSchema}
+  showAds={false}
 >
-  <section class="border-b border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#0a0a0a] py-14 sm:py-20 text-center">
+  <!-- Cabeçalho -->
+  <section class="border-b border-[#ebebeb] dark:border-[#222222] bg-white dark:bg-[#0a0a0a] py-14 sm:py-20">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <h1 class="text-3xl font-bold tracking-tight text-[#171717] dark:text-white sm:text-5xl">
+      <div class="inline-flex items-center gap-2 rounded-full border border-[#ebebeb] dark:border-[#2e2e2e] bg-[#fafafa] dark:bg-[#141414] px-3.5 py-1 text-[11px] font-mono uppercase tracking-wider text-[#4d4d4d] dark:text-[#a1a1aa] shadow-2xs">
+        <span class="h-1.5 w-1.5 rounded-full bg-blue-500"></span>
+        <span>Transparente e Favorável aos Criadores</span>
+      </div>
+
+      <h1 class="mt-4 text-3xl font-bold tracking-tight text-[#171717] dark:text-white sm:text-5xl">
         Termos e Condições
       </h1>
-      <p class="mt-4 text-sm text-[#4d4d4d] dark:text-[#a1a1aa]">
-        Todas as paletas de cores, misturas, códigos CSS e tokens gerados no PigmentLab pertencem exclusivamente a você e podem ser usados livremente.
+
+      <p class="mt-3 text-xs sm:text-sm text-[#8f8f8f] dark:text-[#737373] font-mono">
+        Vigência e última atualização: novembro de 2026 · Versão 1.2
       </p>
-      <p class="mt-4 text-sm text-[#4d4d4d] dark:text-[#a1a1aa]">
-        Para manter o PigmentLab gratuito para todos, nossas páginas podem exibir anúncios veiculados pelo Google AdSense. Cookies publicitários, anúncios limitados e controles regionais de consentimento são regidos pela nossa <a href="/pt/privacy" class="text-[#0070f3] underline">Política de Privacidade</a>.
+
+      <p class="mt-5 text-base sm:text-lg leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa]">
+        Bem-vindo ao <strong class="text-[#171717] dark:text-white font-medium">PigmentLab</strong> (<a href="https://pigmentlaboratory.com" class="underline hover:text-[#0070f3]">pigmentlaboratory.com</a>). Ao acessar ou utilizar nosso site, ferramentas e motores de ciência das cores, você concorda em cumprir os seguintes Termos e Condições.
       </p>
     </div>
   </section>
-</Layout>
 
+  <!-- Resumo -->
+  <section class="border-b border-[#ebebeb] dark:border-[#222222] bg-[#fafafa] dark:bg-[#000000] py-10">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-xs font-mono font-semibold uppercase tracking-wider text-[#8f8f8f] dark:text-[#737373]">
+        Resumo para Criadores e Desenvolvedores
+      </h2>
+
+      <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="rounded-xl border border-[#ebebeb] dark:border-[#262626] bg-white dark:bg-[#0e0e0e] p-5 shadow-2xs">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-50 text-blue-600 dark:bg-blue-950/40 dark:text-blue-400 font-bold text-sm">
+            ✓
+          </div>
+          <h3 class="mt-3 text-sm font-semibold text-[#171717] dark:text-white">Suas cores são suas</h3>
+          <p class="mt-1 text-xs text-[#4d4d4d] dark:text-[#a1a1aa] leading-relaxed">
+            Todas as paletas, códigos CSS e valores HEX misturados pertencem a você para uso pessoal, open source ou comercial.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-[#ebebeb] dark:border-[#262626] bg-white dark:bg-[#0e0e0e] p-5 shadow-2xs">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-50 text-blue-600 dark:bg-blue-950/40 dark:text-blue-400 font-bold text-sm">
+            ✓
+          </div>
+          <h3 class="mt-3 text-sm font-semibold text-[#171717] dark:text-white">Sem royalties</h3>
+          <p class="mt-1 text-xs text-[#4d4d4d] dark:text-[#a1a1aa] leading-relaxed">
+            Sem taxas de licença nem atribuição obrigatória (embora uma menção a pigmentlaboratory.com seja sempre bem-vinda).
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-[#ebebeb] dark:border-[#262626] bg-white dark:bg-[#0e0e0e] p-5 shadow-2xs">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-50 text-blue-600 dark:bg-blue-950/40 dark:text-blue-400 font-bold text-sm">
+            ✓
+          </div>
+          <h3 class="mt-3 text-sm font-semibold text-[#171717] dark:text-white">Gratuito «como está»</h3>
+          <p class="mt-1 text-xs text-[#4d4d4d] dark:text-[#a1a1aa] leading-relaxed">
+            As simulações fornecem estimativas científicas; sempre teste lotes físicos antes de produção em grande volume.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conteúdo detalhado -->
+  <section class="bg-white dark:bg-[#0a0a0a] py-14 sm:py-20">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-12 text-sm sm:text-base leading-relaxed text-[#4d4d4d] dark:text-[#a1a1aa]">
+
+      <!-- Seção 1 -->
+      <div>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          1. Aceitação dos Termos
+        </h2>
+        <p class="mt-4">
+          Ao visitar, navegar ou utilizar qualquer parte do PigmentLab, você confirma ter idade legal para aceitar este acordo ou contar com a autorização de um responsável. Se não concordar com alguma disposição destes Termos, interrompa imediatamente o uso do site.
+        </p>
+      </div>
+
+      <!-- Seção 2 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          2. Descrição do Serviço
+        </h2>
+        <p class="mt-4">
+          O PigmentLab disponibiliza ferramentas computacionais gratuitas de ciência das cores, incluindo:
+        </p>
+        <ul class="mt-3 list-disc pl-6 space-y-2 text-sm">
+          <li><strong>Estúdio de Mistura Subtrativa:</strong> Simulações ópticas de absorção e espalhamento de pigmentos segundo Kubelka-Munk.</li>
+          <li><strong>Círculo Artístico Bauhaus:</strong> Roda RYB de 12 matizes de Johannes Itten com harmonias clássicas e escalas de tons.</li>
+          <li><strong>Auditoria de Acessibilidade:</strong> Cálculos de contraste WCAG 2.1 e simulador de daltonismo (CVD).</li>
+          <li><strong>Exportação CSS e Tokens:</strong> Geração em tempo real de <code class="font-mono text-xs">color-mix()</code>, OKLCH, OKLab, HEX e RGB.</li>
+        </ul>
+        <p class="mt-3 text-sm">
+          Reservamo-nos o direito de aprimorar, modificar ou suspender temporariamente partes do serviço sem aviso prévio para preservar a qualidade técnica.
+        </p>
+        <p class="mt-3 text-sm">
+          Para manter o PigmentLab gratuito para todos, as páginas de ferramentas podem exibir anúncios veiculados pelo Google AdSense. Cookies publicitários, anúncios limitados e controles regionais de consentimento são regidos pela nossa <a href="/pt/privacy" class="text-[#0070f3] underline">Política de Privacidade</a>.
+        </p>
+      </div>
+
+      <!-- Seção 3 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          3. Propriedade das Cores Geradas e Licença Comercial
+        </h2>
+        <p class="mt-4">
+          Acreditamos que a cor é um bem universal. <strong>O PigmentLab não reivindica nenhuma propriedade sobre valores de cor, paletas, receitas de mistura ou código CSS gerados em nossa plataforma.</strong>
+        </p>
+        <p class="mt-3">
+          Concedemos a você permissão mundial, perpétua, irrevogável e livre de royalties para usar, publicar, distribuir e explorar comercialmente qualquer combinação de cores ou código CSS produzido no PigmentLab em:
+        </p>
+        <ul class="mt-3 list-disc pl-6 space-y-2 text-sm">
+          <li>Software web e móvel comercial, kits de interface, sistemas de design e aplicativos.</li>
+          <li>Obras físicas, pinturas, tecidos, design de interiores e produtos industriais.</li>
+          <li>Materiais de marketing, identidade de marca, logotipos e mídias impressas.</li>
+          <li>Bibliotecas de código aberto e materiais educacionais.</li>
+        </ul>
+      </div>
+
+      <!-- Seção 4 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          4. Propriedade Intelectual do PigmentLab
+        </h2>
+        <p class="mt-4">
+          Embora as cores e paletas geradas pertençam integralmente a você, o site PigmentLab, sua interface visual, identidade de marca, logotipos, código-fonte matemático e documentação original são propriedade intelectual do PigmentLab e protegidos pelas leis internacionais de direitos autorais. É proibido realizar engenharia reversa, descompilar ou replicar o site em iframes competitivos sem consentimento prévio por escrito.
+        </p>
+      </div>
+
+      <!-- Seção 5 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          5. Precisão de Cor e Aviso Científico
+        </h2>
+        <p class="mt-4">
+          O PigmentLab busca o mais alto grau de realismo físico e óptico. Contudo, considere as limitações inerentes aos displays e materiais reais:
+        </p>
+        <ul class="mt-3 list-disc pl-6 space-y-2 text-sm">
+          <li><strong>Gamas de hardware:</strong> Monitores comuns operam em espaços RGB (sRGB, Display P3). Alguns pigmentos físicos possuem espectros de refletância fora dessas gamas digitais.</li>
+          <li><strong>Variações de fabricante:</strong> Formulações reais de tintas (ex.: Amarelo Cádmio ou Azul Cobalto) variam entre marcas (Winsor &amp; Newton, Golden, Gamblin) conforme o aglutinante, pureza e moagem.</li>
+          <li><strong>Aplicações industriais:</strong> Para manufatura crítica (pintura automotiva, plásticos, tingimento têxtil), os modelos computacionais devem ser sempre validados com espectrofotômetro sob iluminação controlada.</li>
+        </ul>
+      </div>
+
+      <!-- Seção 6 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          6. Política de Uso Aceitável
+        </h2>
+        <p class="mt-4">
+          Ao utilizar o PigmentLab, você concorda em não:
+        </p>
+        <ul class="mt-3 list-disc pl-6 space-y-2 text-sm">
+          <li>Tentar interromper, sobrecarregar ou comprometer nossa infraestrutura com ataques de negação de serviço (DDoS).</li>
+          <li>Implantar scrapers ou bots automatizados que prejudiquem o desempenho para outros usuários.</li>
+          <li>Representar falsamente o PigmentLab ou alegar endosso oficial inexistente.</li>
+        </ul>
+      </div>
+
+      <!-- Seção 7 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          7. Isenção de Garantias
+        </h2>
+        <p class="mt-4">
+          O PigmentLab é fornecido <strong>«no estado em que se encontra»</strong> e <strong>«conforme disponível»</strong>, sem garantias expressas, legais ou implícitas. Na máxima extensão permitida por lei, o PigmentLab se isenta de garantias de comercialização, adequação a um propósito específico, precisão ou disponibilidade ininterrupta.
+        </p>
+      </div>
+
+      <!-- Seção 8 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          8. Limitação de Responsabilidade
+        </h2>
+        <p class="mt-4">
+          Em nenhuma circunstância o PigmentLab, seus responsáveis ou colaboradores serão responsáveis por danos diretos, indiretos, incidentais, especiais ou consequentes (incluindo perda de lucros, erros em tingimento físico ou interrupção de negócios) resultantes do uso ou da impossibilidade de uso da plataforma.
+        </p>
+      </div>
+
+      <!-- Seção 9 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          9. Lei Aplicável e Alterações
+        </h2>
+        <p class="mt-4">
+          Estes Termos são interpretados segundo os princípios gerais do direito comercial aplicável. Podemos atualizá-los periodicamente; qualquer revisão será publicada nesta página com a data atualizada no topo.
+        </p>
+      </div>
+
+      <!-- Seção 10 -->
+      <div class="pt-6 border-t border-[#ebebeb] dark:border-[#222222]">
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[#171717] dark:text-white">
+          10. Informações de Contato
+        </h2>
+        <p class="mt-4">
+          Caso tenha dúvidas ou sugestões sobre estes Termos e Condições, entre em contato pelo e-mail:
+        </p>
+        <div class="mt-4 rounded-xl border border-[#ebebeb] dark:border-[#262626] bg-[#fafafa] dark:bg-[#141414] p-5">
+          <p class="font-mono text-sm text-[#171717] dark:text-white">
+            <strong>E-mail:</strong> <a href="mailto:legal@pigmentlaboratory.com" class="text-[#0070f3] hover:underline">legal@pigmentlaboratory.com</a>
+          </p>
+          <p class="mt-2 text-xs text-[#8f8f8f] dark:text-[#737373]">
+            Ou envie sua mensagem diretamente pela nossa <a href="/pt/contact" class="text-[#171717] dark:text-white underline">Página de Contato</a>.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</Layout>
